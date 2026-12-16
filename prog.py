@@ -1,7 +1,7 @@
 import pandas as pd
 import json
 
-excel_file = "classroom.xlsx"
+excel_file = "Courses_sem8_combined.xlsx"
 output_file = "./public/courses.json"
 
 def clean_value(value):

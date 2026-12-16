@@ -13,7 +13,7 @@ const TimetableGenerator = () => {
   const [clashMessage, setClashMessage] = useState('');
   const [editingId, setEditingId] = useState(null);
   const [showAddManual, setShowAddManual] = useState(false);
-  const [showClassrooms, setShowClassrooms] = useState(true);
+  const [showClassrooms, setShowClassrooms] = useState(false);
 
   // const colors = ['#FFE5E5', '#FFE5F0', '#F0E5FF', '#E5F0FF', '#E5F5FF', '#E5FFE5', '#F5FFE5', '#FFE5CC'];
   const colors = [
@@ -482,7 +482,7 @@ const nextAvailableColor = colors.find(c => !usedColors.has(c)) || colors[0];
             <h2 className="text-2xl font-bold text-gray-800">Weekly Timetable</h2>
             {selectedCourses.length > 0 && (
               <div className="flex justify-center items-center gap-x-2">
-             <button
+             {/* <button
   onClick={() => setShowClassrooms(!showClassrooms)}
   className={`flex items-center gap-2 px-6 py-3 rounded-lg font-semibold transition
     ${
@@ -494,7 +494,7 @@ const nextAvailableColor = colors.find(c => !usedColors.has(c)) || colors[0];
 >
   {showClassrooms ? <EyeOff size={20} /> : <Eye size={20} />}
   {showClassrooms ? "Hide Classrooms" : "Show Classrooms"}
-</button>
+</button> */}
 
               <button
                 onClick={exportToPNG}
