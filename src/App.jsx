@@ -14,6 +14,8 @@ const TimetableGenerator = () => {
   const [editingId, setEditingId] = useState(null);
   const [showAddManual, setShowAddManual] = useState(false);
   const [showClassrooms, setShowClassrooms] = useState(false);
+  const [urlReady, setUrlReady] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
 
   // const colors = ['#FFE5E5', '#FFE5F0', '#F0E5FF', '#E5F0FF', '#E5F5FF', '#E5FFE5', '#F5FFE5', '#FFE5CC'];
   const colors = [
@@ -122,7 +124,7 @@ V:[{day:'Tue', start: '12pm', end:'1pm' }, {day: 'Thu', start: '12pm', end: '1pm
         return response.json();
       })
       .then((sampleCourses) => {
-        const processedCourses = sampleCourses.courses.map((c) => {
+        const processedCourses = sampleCourses.courses.map((c, index) => {
           let schedule = [];
           
           // Handle specific custom schedules
@@ -135,18 +137,55 @@ V:[{day:'Tue', start: '12pm', end:'1pm' }, {day: 'Thu', start: '12pm', end: '1pm
 
           return {
             ...c,
+            // Serial number for share links; falls back to position (same as prog.py)
+            sno: Number(c.sno) || index + 1,
             schedule,
             // color: c.color || colors[Math.floor(Math.random() * colors.length)],
           };
         });
 
         setCourses(processedCourses);
+
+        // Restore a shared timetable from ?c=1,2,3
+        const param = new URLSearchParams(window.location.search).get('c');
+        if (param) {
+          const restored = [];
+          param.split(',').map(Number).forEach((sno) => {
+            const c = processedCourses.find((pc) => pc.sno === sno);
+            if (!c || restored.some((r) => r.sno === sno)) return;
+            const newCourse = {
+              ...c,
+              id: Date.now() + Math.random(),
+              color: colors[restored.length % colors.length],
+            };
+            if (!checkOverlap(newCourse, restored)) restored.push(newCourse);
+          });
+          setSelectedCourses(restored);
+        }
+        setUrlReady(true);
       })
       .catch((error) => {
         console.error("Error loading courses:", error);
       });
   }, []);
 
+
+  // Keep the URL in sync with selected catalogue courses
+  useEffect(() => {
+    if (!urlReady) return;
+    const snos = selectedCourses.filter((c) => c.sno).map((c) => c.sno);
+    const url = new URL(window.location.href);
+    if (snos.length) url.searchParams.set('c', snos.join(','));
+    else url.searchParams.delete('c');
+    window.history.replaceState(null, '', url.toString().replace(/%2C/g, ','));
+  }, [selectedCourses, urlReady]);
+
+  const copyShareLink = () => {
+    navigator.clipboard.writeText(window.location.href).then(() => {
+      setLinkCopied(true);
+      setTimeout(() => setLinkCopied(false), 2000);
+    });
+  };
 
   const addCourseToTimetable = (course) => {
     // 1. Find which colors are currently used in the schedule
@@ -456,7 +495,15 @@ const nextAvailableColor = colors.find(c => !usedColors.has(c)) || colors[0];
         {/* Selected Courses Section */}
         {selectedCourses.length > 0 && (
           <div className="bg-white rounded-2xl shadow-lg p-8 mb-8">
-            <h2 className="text-2xl font-bold text-gray-800 mb-6">Selected Courses</h2>
+            <div className="flex justify-between items-center mb-6">
+              <h2 className="text-2xl font-bold text-gray-800">Selected Courses</h2>
+              <button
+                onClick={copyShareLink}
+                className="px-4 py-2 rounded-lg font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition"
+              >
+                {linkCopied ? 'Copied!' : 'Copy link'}
+              </button>
+            </div>
             <div className="space-y-4">
               {selectedCourses.map(course => (
                 <CourseRow

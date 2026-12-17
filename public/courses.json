@@ -1,6 +1,7 @@
 {
     "courses": [
         {
+            "sno": 1,
             "code": "AIL7550",
             "name": "AI and Cybersecurity",
             "LTP": "3-0-0",
@@ -9,6 +10,7 @@
             "Instructor": "Manish Aggarwal"
         },
         {
+            "sno": 2,
             "code": "MSL71210",
             "name": "Information Technology Framework",
             "LTP": "1-0-0-1",
@@ -17,6 +19,7 @@
             "Instructor": "Manish Aggarwal"
         },
         {
+            "sno": 3,
             "code": "AIL4080",
             "name": "Introduction to Cognitive Science",
             "LTP": "3-0-0",
@@ -25,6 +28,7 @@
             "Instructor": "Shilpa Dang"
         },
         {
+            "sno": 4,
             "code": "AIL7150",
             "name": "Connectomics",
             "LTP": "3-0-0",
@@ -33,6 +37,7 @@
             "Instructor": "Shilpa Dang"
         },
         {
+            "sno": 5,
             "code": "AIL7130",
             "name": "Introduction to Brain Computer Interface",
             "LTP": "3-0-2",
@@ -41,6 +46,7 @@
             "Instructor": "Vignesh Muralidharan"
         },
         {
+            "sno": 6,
             "code": "AIL7490",
             "name": "Multimodal Learning with Vision and Language",
             "LTP": "3-0-0",
@@ -49,6 +55,7 @@
             "Instructor": "Divya Saxena"
         },
         {
+            "sno": 7,
             "code": "AIL7140",
             "name": "Advanced Computer Vision",
             "LTP": "3-0-0",
@@ -57,6 +64,7 @@
             "Instructor": "Rajendra Nagar"
         },
         {
+            "sno": 8,
             "code": "AID4120",
             "name": "Minor Project 2",
             "LTP": "0-0-3",
@@ -65,6 +73,7 @@
             "Instructor": "Anil Kumar Tiwari/Head"
         },
         {
+            "sno": 9,
             "code": "AIT8960",
             "name": "PhD Thesis",
             "LTP": "0-0-8",
@@ -73,6 +82,7 @@
             "Instructor": "Anil Kumar Tiwari/Head"
         },
         {
+            "sno": 10,
             "code": "AIT8970",
             "name": "PhD Thesis",
             "LTP": "0-0-16",
@@ -81,6 +91,7 @@
             "Instructor": "Anil Kumar Tiwari/Head"
         },
         {
+            "sno": 11,
             "code": "AIT8980",
             "name": "PhD Thesis",
             "LTP": "0-0-6",
@@ -89,6 +100,7 @@
             "Instructor": "Anil Kumar Tiwari/Head"
         },
         {
+            "sno": 12,
             "code": "AIT8990",
             "name": "PhD Thesis",
             "LTP": "0-0-12",
@@ -97,6 +109,7 @@
             "Instructor": "Anil Kumar Tiwari/Head"
         },
         {
+            "sno": 13,
             "code": "MSL4020",
             "name": "Introduction to Entrepreneurship",
             "LTP": "2-0-2",
@@ -105,6 +118,7 @@
             "Instructor": "Ansita Agarwal"
         },
         {
+            "sno": 14,
             "code": "MSL7110",
             "name": "Global Economy",
             "LTP": "1-0-0",
@@ -113,6 +127,7 @@
             "Instructor": "Devi Prasad Dash"
         },
         {
+            "sno": 15,
             "code": "MSL7120",
             "name": "Managing Human Capital",
             "LTP": "2-0-0",
@@ -121,6 +136,7 @@
             "Instructor": "Venkat Ram Reddy"
         },
         {
+            "sno": 16,
             "code": "MSL7140",
             "name": "Managing Digital Enterprises",
             "LTP": "2-0-0",
@@ -129,6 +145,7 @@
             "Instructor": "Deepak Saxena"
         },
         {
+            "sno": 17,
             "code": "MSL7180",
             "name": "Operations Management",
             "LTP": "2-0-0",
@@ -137,6 +154,7 @@
             "Instructor": "Vinod Vijay Kumar"
         },
         {
+            "sno": 18,
             "code": "MSL73130",
             "name": "Marketing Frameworks and Practice",
             "LTP": "3-0-0",
@@ -145,6 +163,7 @@
             "Instructor": "Neha & Anuj Kapoor"
         },
         {
+            "sno": 19,
             "code": "MSL73140",
             "name": "Business Economics-II",
             "LTP": "3-0-0",
@@ -153,6 +172,7 @@
             "Instructor": "Seema, Bhushan & Devi"
         },
         {
+            "sno": 20,
             "code": "MSL73150",
             "name": "Strategic Management",
             "LTP": "3-0-0",
@@ -161,6 +181,7 @@
             "Instructor": "Jitesh Mohnot"
         },
         {
+            "sno": 21,
             "code": "MSL73160",
             "name": "New Venture Planning",
             "LTP": "3-0-0",
@@ -169,6 +190,7 @@
             "Instructor": "Vidit Mohan"
         },
         {
+            "sno": 22,
             "code": "MSL73170",
             "name": "Introduction to Operations Management",
             "LTP": "3-0-0",
@@ -177,6 +199,7 @@
             "Instructor": "Monika Tanwar"
         },
         {
+            "sno": 23,
             "code": "MSL73180",
             "name": "Digital Enterprise Management",
             "LTP": "3-0-0",
@@ -185,6 +208,7 @@
             "Instructor": "Aman Pathak"
         },
         {
+            "sno": 24,
             "code": "MSL73190",
             "name": "Legal and Taxation Aspects of Business",
             "LTP": "3-0-0",
@@ -193,6 +217,7 @@
             "Instructor": "Manu Kanchan & Jitesh Mohnot"
         },
         {
+            "sno": 25,
             "code": "MSL73670",
             "name": "New Venture Financing",
             "LTP": "3-0-0",
@@ -201,6 +226,7 @@
             "Instructor": "Ansita Agarwal"
         },
         {
+            "sno": 26,
             "code": "MSL73690",
             "name": "International Business",
             "LTP": "3-0-0",
@@ -209,6 +235,7 @@
             "Instructor": "Bhushan Praveen Jangam"
         },
         {
+            "sno": 27,
             "code": "MSL73930",
             "name": "Deep Learning Applications for Business",
             "LTP": "3-0-0",
@@ -217,6 +244,7 @@
             "Instructor": "Aman Pathak"
         },
         {
+            "sno": 28,
             "code": "MSL73710",
             "name": "Digital Business Models",
             "LTP": "3-0-0",
@@ -225,6 +253,7 @@
             "Instructor": "Vidit Mohan (2) & Jitesh Mohnot (1)"
         },
         {
+            "sno": 29,
             "code": "MSL73720",
             "name": "Design Thinking and Innovation Strategy",
             "LTP": "3-0-0",
@@ -233,6 +262,7 @@
             "Instructor": "Abhishek"
         },
         {
+            "sno": 30,
             "code": "MSL73740",
             "name": "Technology Forecasting and Assessment",
             "LTP": "3-0-0",
@@ -241,6 +271,7 @@
             "Instructor": "Vinod Vijay Kumar"
         },
         {
+            "sno": 31,
             "code": "MSL73750",
             "name": "Supply Chain Analytics",
             "LTP": "3-0-0",
@@ -249,6 +280,7 @@
             "Instructor": "Magesh Nagarajan"
         },
         {
+            "sno": 32,
             "code": "MSL73780",
             "name": "Logistics Management",
             "LTP": "3-0-0",
@@ -257,6 +289,7 @@
             "Instructor": "Monika Tanwar"
         },
         {
+            "sno": 33,
             "code": "MSL73790",
             "name": "Game Theory for Business Decisions",
             "LTP": "3-0-0",
@@ -265,6 +298,7 @@
             "Instructor": "Srivatsa Srinivas S"
         },
         {
+            "sno": 34,
             "code": "MSL73870",
             "name": "Marketing of Services – People, Process and Environment",
             "LTP": "3-0-0",
@@ -273,6 +307,7 @@
             "Instructor": "Manu Kanchan"
         },
         {
+            "sno": 35,
             "code": "MSL73890",
             "name": "Integrated Marketing Communications",
             "LTP": "3-0-0",
@@ -281,6 +316,7 @@
             "Instructor": "Neha"
         },
         {
+            "sno": 36,
             "code": "MSL73990",
             "name": "Investment and Portfolio Management",
             "LTP": "3-0-0",
@@ -289,6 +325,7 @@
             "Instructor": "Manisha Yadav"
         },
         {
+            "sno": 37,
             "code": "MSL74010",
             "name": "Money, Banking and Financial Markets",
             "LTP": "3-0-0",
@@ -297,6 +334,7 @@
             "Instructor": "Seema Saini"
         },
         {
+            "sno": 38,
             "code": "MSL74100",
             "name": "Technology Leadership",
             "LTP": "3-0-0",
@@ -305,6 +343,7 @@
             "Instructor": "Venkat Ram Reddy"
         },
         {
+            "sno": 39,
             "code": "MSL74290",
             "name": "Neuro Marketing",
             "LTP": "3-0-0",
@@ -313,6 +352,7 @@
             "Instructor": "Anuj Pal Kapoor"
         },
         {
+            "sno": 40,
             "code": "MSL73920",
             "name": "Digital Marketing Analytics and Optimization",
             "LTP": "3-0-0",
@@ -321,6 +361,7 @@
             "Instructor": "Deepak Srivastav"
         },
         {
+            "sno": 41,
             "code": "MSL74430",
             "name": "Foundations of Research in Marketing",
             "LTP": "3-0-0",
@@ -329,6 +370,7 @@
             "Instructor": "Neha"
         },
         {
+            "sno": 42,
             "code": "MSN7060",
             "name": "Corporate Communication",
             "LTP": "1-0-0",
@@ -337,6 +379,7 @@
             "Instructor": ""
         },
         {
+            "sno": 43,
             "code": "MSP7040",
             "name": "Business Plan Phase II",
             "LTP": "0-0-4",
@@ -345,6 +388,7 @@
             "Instructor": "Vidit, Jitesh & Ansita"
         },
         {
+            "sno": 44,
             "code": "MSP7060",
             "name": "Data Management & Analysis",
             "LTP": "0-0-4(2)",
@@ -353,6 +397,7 @@
             "Instructor": "Bhargab"
         },
         {
+            "sno": 45,
             "code": "MSP7090",
             "name": "MBA Project Tech solution",
             "LTP": "0-0-6",
@@ -361,6 +406,7 @@
             "Instructor": "Manu Kanchan"
         },
         {
+            "sno": 46,
             "code": "MST8030",
             "name": "Thesis",
             "LTP": "0-0-32",
@@ -369,6 +415,7 @@
             "Instructor": "Venkat Ram Reddy"
         },
         {
+            "sno": 47,
             "code": "MST8060",
             "name": "Thesis",
             "LTP": "0-0-24",
@@ -377,6 +424,7 @@
             "Instructor": "Venkat Ram Reddy"
         },
         {
+            "sno": 48,
             "code": "OAL7010",
             "name": "Innovation and IP Management",
             "LTP": "1-0-0",
@@ -385,6 +433,7 @@
             "Instructor": "Manu Kanchan, Deepak Saxena"
         },
         {
+            "sno": 49,
             "code": "OAL7010",
             "name": "Innovation and IP Management",
             "LTP": "1-0-0",
@@ -393,6 +442,7 @@
             "Instructor": "Sumit Kalra"
         },
         {
+            "sno": 50,
             "code": "OAN7010",
             "name": "System Engineering and Project Management",
             "LTP": "1-0-0",
@@ -401,6 +451,7 @@
             "Instructor": "Deepak Srivastav"
         },
         {
+            "sno": 51,
             "code": "ENL1040",
             "name": "Introduction to Green Economy",
             "LTP": "3-0-0",
@@ -409,6 +460,7 @@
             "Instructor": "Souryabrata Mohapatra"
         },
         {
+            "sno": 52,
             "code": "ENL1030",
             "name": "Indian Financial System",
             "LTP": "3-0-0",
@@ -417,6 +469,7 @@
             "Instructor": "Seema Saini"
         },
         {
+            "sno": 53,
             "code": "ENL7050",
             "name": "Empirical Methods for Economic Policy Analysis",
             "LTP": "3-0-0",
@@ -425,6 +478,7 @@
             "Instructor": "Seema"
         },
         {
+            "sno": 54,
             "code": "ENL7010",
             "name": "Principles of Macroeconomics",
             "LTP": "3-0-0",
@@ -433,6 +487,7 @@
             "Instructor": "Gopakumar"
         },
         {
+            "sno": 55,
             "code": "ENL4050",
             "name": "Econometrics Lab",
             "LTP": "1-0-2",
@@ -441,6 +496,7 @@
             "Instructor": "Dweepobotee Brahma"
         },
         {
+            "sno": 56,
             "code": "ENL7170",
             "name": "Causal Econometrics",
             "LTP": "2-0-2",
@@ -449,6 +505,7 @@
             "Instructor": "Dweepobotee Brahma"
         },
         {
+            "sno": 57,
             "code": "ENL7110",
             "name": "Behavioral Economics and Decision Theory",
             "LTP": "3-0-0",
@@ -457,6 +514,7 @@
             "Instructor": "Abhinaba Lahiri"
         },
         {
+            "sno": 58,
             "code": "ENL4060",
             "name": "Games and Economic Behaviour",
             "LTP": "3-0-0",
@@ -465,6 +523,7 @@
             "Instructor": "Abhinaba Lahiri"
         },
         {
+            "sno": 59,
             "code": "ENL7220",
             "name": "Foundations of Economic Research",
             "LTP": "3-0-0",
@@ -473,6 +532,7 @@
             "Instructor": "Souryabrata Mohapatra"
         },
         {
+            "sno": 60,
             "code": "ENL7210",
             "name": "Modern Growth Economics",
             "LTP": "3-0-0",
@@ -481,6 +541,7 @@
             "Instructor": "Devi Prasad Dash"
         },
         {
+            "sno": 61,
             "code": "ENT8910",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -489,6 +550,7 @@
             "Instructor": "Jangam Bhushan Praveen"
         },
         {
+            "sno": 62,
             "code": "MAL1120",
             "name": "Mathematics II",
             "LTP": "",
@@ -497,6 +559,7 @@
             "Instructor": "Sukhendu Ghsosh+ Bimal Mandol"
         },
         {
+            "sno": 63,
             "code": "MAL2040",
             "name": "Design and Analysis of Experiments",
             "LTP": "",
@@ -505,6 +568,7 @@
             "Instructor": "Brahadeesh Sankarnarayanan"
         },
         {
+            "sno": 64,
             "code": "MAL3010",
             "name": "Maths for Big Data",
             "LTP": "",
@@ -513,6 +577,7 @@
             "Instructor": "Subhas Bhagat"
         },
         {
+            "sno": 65,
             "code": "MAL1080",
             "name": "Mathematics-2",
             "LTP": "",
@@ -521,6 +586,7 @@
             "Instructor": "Shaily Verma"
         },
         {
+            "sno": 66,
             "code": "MAL2130",
             "name": "Multivariable Calculus",
             "LTP": "",
@@ -529,6 +595,7 @@
             "Instructor": "Tuhina Mukherjee"
         },
         {
+            "sno": 67,
             "code": "MAL2140",
             "name": "Differential Equations",
             "LTP": "",
@@ -537,6 +604,7 @@
             "Instructor": "Pradip Sasmal"
         },
         {
+            "sno": 68,
             "code": "MAL2150",
             "name": "Groups and Rings",
             "LTP": "",
@@ -545,6 +613,7 @@
             "Instructor": "Dilpreet Kaur"
         },
         {
+            "sno": 69,
             "code": "MAL3050",
             "name": "Numerical Computations",
             "LTP": "",
@@ -553,6 +622,7 @@
             "Instructor": "Moumita Mondal"
         },
         {
+            "sno": 70,
             "code": "MAL3090",
             "name": "Elementary Number theory",
             "LTP": "",
@@ -561,6 +631,7 @@
             "Instructor": "Sahil Gehlawat"
         },
         {
+            "sno": 71,
             "code": "MAL2220",
             "name": "Project",
             "LTP": "",
@@ -569,6 +640,7 @@
             "Instructor": "Dilpreet Kaur"
         },
         {
+            "sno": 72,
             "code": "MAL3070",
             "name": "Operations Research",
             "LTP": "",
@@ -577,6 +649,7 @@
             "Instructor": "Puneet Sharma"
         },
         {
+            "sno": 73,
             "code": "MAL3110",
             "name": "Introduction to Combinatorics",
             "LTP": "",
@@ -585,6 +658,7 @@
             "Instructor": "Kriti Goel"
         },
         {
+            "sno": 74,
             "code": "MAL6160",
             "name": "Multivariable Calculus and Differential Geometry",
             "LTP": "",
@@ -593,6 +667,7 @@
             "Instructor": "Kiran Meena"
         },
         {
+            "sno": 75,
             "code": "MAL6170",
             "name": "Programming Lab",
             "LTP": "",
@@ -601,6 +676,7 @@
             "Instructor": "Gaurav Bhatnagar"
         },
         {
+            "sno": 76,
             "code": "MAL6180",
             "name": "Complex Analysis",
             "LTP": "",
@@ -609,6 +685,7 @@
             "Instructor": "Rajat Gupta"
         },
         {
+            "sno": 77,
             "code": "MAL6190",
             "name": "Measure and Integration",
             "LTP": "",
@@ -617,6 +694,7 @@
             "Instructor": "Tuhina Mukherjee"
         },
         {
+            "sno": 78,
             "code": "MAL6210",
             "name": "Functional Analysis",
             "LTP": "",
@@ -625,6 +703,7 @@
             "Instructor": "Abhishek Sarkar"
         },
         {
+            "sno": 79,
             "code": "MAL6220",
             "name": "Topology",
             "LTP": "",
@@ -633,6 +712,7 @@
             "Instructor": "VVMS Chandramouli"
         },
         {
+            "sno": 80,
             "code": "MAL7380",
             "name": "Representation of Finite Groups",
             "LTP": "",
@@ -641,6 +721,7 @@
             "Instructor": "Dilpreet Kaur"
         },
         {
+            "sno": 81,
             "code": "MAL7340",
             "name": "Number Theory",
             "LTP": "",
@@ -649,6 +730,7 @@
             "Instructor": "Rajat Gupta"
         },
         {
+            "sno": 82,
             "code": "MAL7090",
             "name": "Numerical Solutions of Partial Differential Equations",
             "LTP": "",
@@ -657,6 +739,7 @@
             "Instructor": "Abhishek Sarkar"
         },
         {
+            "sno": 83,
             "code": "MAL7130",
             "name": "Statistical Inference",
             "LTP": "",
@@ -665,6 +748,7 @@
             "Instructor": "Nil Kamal Hazra"
         },
         {
+            "sno": 84,
             "code": "MAD7050",
             "name": "M.Sc Project-2",
             "LTP": "",
@@ -673,6 +757,7 @@
             "Instructor": "Kiran Meeena"
         },
         {
+            "sno": 85,
             "code": "CSL7590",
             "name": "Deep Learning",
             "LTP": "",
@@ -681,6 +766,7 @@
             "Instructor": "Anshuman Paul"
         },
         {
+            "sno": 86,
             "code": "MAL7430",
             "name": "Time Series Analysis",
             "LTP": "",
@@ -689,6 +775,7 @@
             "Instructor": "Nil Kamal Hazra"
         },
         {
+            "sno": 87,
             "code": "MAL7500",
             "name": "Multi-Objective Optimization",
             "LTP": "",
@@ -697,6 +784,7 @@
             "Instructor": "M Abu"
         },
         {
+            "sno": 88,
             "code": "MAL7140",
             "name": "Financial Engineering",
             "LTP": "",
@@ -705,6 +793,7 @@
             "Instructor": "Bhargab Chattopadhyay"
         },
         {
+            "sno": 89,
             "code": "CSL7480",
             "name": "Cryptography",
             "LTP": "",
@@ -713,6 +802,7 @@
             "Instructor": "Bimal Mandal"
         },
         {
+            "sno": 90,
             "code": "QCL7350",
             "name": "Quantum Inspired Optimization",
             "LTP": "",
@@ -721,6 +811,7 @@
             "Instructor": "Kiran Hiremath"
         },
         {
+            "sno": 91,
             "code": "MAT7220",
             "name": "M.Tech. Thesis-II",
             "LTP": "",
@@ -729,6 +820,7 @@
             "Instructor": "Sahil Gehlawat"
         },
         {
+            "sno": 92,
             "code": "MAL7570",
             "name": "Theory of Differential Equations",
             "LTP": "",
@@ -737,6 +829,7 @@
             "Instructor": "Anuj Kumar"
         },
         {
+            "sno": 93,
             "code": "MAL7440",
             "name": "Machine Learning and Pattern Recognition",
             "LTP": "",
@@ -745,6 +838,7 @@
             "Instructor": "Subhas Bhagat"
         },
         {
+            "sno": 94,
             "code": "MAL7580",
             "name": "Numerical Analysis",
             "LTP": "",
@@ -753,6 +847,7 @@
             "Instructor": "Moumita Mondal"
         },
         {
+            "sno": 95,
             "code": "MAL7110",
             "name": "Foundations of Data Science",
             "LTP": "",
@@ -761,6 +856,7 @@
             "Instructor": "VVMS Chandramouli"
         },
         {
+            "sno": 96,
             "code": "MAL7120",
             "name": "Data Analytics",
             "LTP": "",
@@ -769,6 +865,7 @@
             "Instructor": "Divya Kappara"
         },
         {
+            "sno": 97,
             "code": "CSL7620",
             "name": "Machine Learning",
             "LTP": "",
@@ -777,6 +874,7 @@
             "Instructor": "Anshuman Paul"
         },
         {
+            "sno": 98,
             "code": "MAT8980",
             "name": "PhD Thesis",
             "LTP": "0-0-0-6",
@@ -785,6 +883,7 @@
             "Instructor": ""
         },
         {
+            "sno": 99,
             "code": "MAT8990",
             "name": "PhD Thesis",
             "LTP": "0-0-0-12",
@@ -793,6 +892,7 @@
             "Instructor": ""
         },
         {
+            "sno": 100,
             "code": "MAT8020",
             "name": "PhD Thesis",
             "LTP": "0-0-16",
@@ -801,6 +901,7 @@
             "Instructor": ""
         },
         {
+            "sno": 101,
             "code": "MAT7220",
             "name": "M.Tech. Thesis-II",
             "LTP": "",
@@ -809,6 +910,7 @@
             "Instructor": "Bimal Mandal"
         },
         {
+            "sno": 102,
             "code": "MAL7500",
             "name": "Multi-Objective Optimization",
             "LTP": "",
@@ -817,6 +919,7 @@
             "Instructor": "Dr. Md Abu Talhamainuddin Ansary"
         },
         {
+            "sno": 103,
             "code": "MAL7400",
             "name": "Computational Game Theory",
             "LTP": "",
@@ -825,6 +928,7 @@
             "Instructor": "Prof. Puneet Sharma"
         },
         {
+            "sno": 104,
             "code": "MAL7580",
             "name": "Numerical Analysis",
             "LTP": "",
@@ -833,6 +937,7 @@
             "Instructor": "Prof. Gaurav Bhatnagar"
         },
         {
+            "sno": 105,
             "code": "CIN2010",
             "name": "Introduction to Profession",
             "LTP": "0-0-2",
@@ -841,6 +946,7 @@
             "Instructor": "Falak Vats"
         },
         {
+            "sno": 106,
             "code": "CIL2110",
             "name": "Transportation Engineering-I",
             "LTP": "3-0-0",
@@ -849,6 +955,7 @@
             "Instructor": "Subham Jain"
         },
         {
+            "sno": 107,
             "code": "CIL2090",
             "name": "Structural Analysis",
             "LTP": "3-0-0",
@@ -857,6 +964,7 @@
             "Instructor": "P Ravi Prakash"
         },
         {
+            "sno": 108,
             "code": "CIP2020",
             "name": "Civil Engineering Laboratory - II (Structural Analysis Lab, Hydraulics Engineering Lab, Soil Mechanics Lab)",
             "LTP": "0-0-6",
@@ -865,6 +973,7 @@
             "Instructor": "P Ravi Prakash, Saran Aadhar, Pradeep Kumar Dammala"
         },
         {
+            "sno": 109,
             "code": "CIL2100",
             "name": "Soil Mechanics",
             "LTP": "3-1-0",
@@ -873,6 +982,7 @@
             "Instructor": "Pradeep Kumar Dammala"
         },
         {
+            "sno": 110,
             "code": "CIL2120",
             "name": "Engineering Hydrology",
             "LTP": "3-0-0",
@@ -881,6 +991,7 @@
             "Instructor": "Mayank Suman"
         },
         {
+            "sno": 111,
             "code": "CIL2130",
             "name": "Air Pollution and Solid Waste Management",
             "LTP": "3-0-0",
@@ -889,6 +1000,7 @@
             "Instructor": "Amit Sharma"
         },
         {
+            "sno": 112,
             "code": "CIL3060",
             "name": "Advanced Structural Analysis",
             "LTP": "3-0-2",
@@ -897,6 +1009,7 @@
             "Instructor": "Falak Vats"
         },
         {
+            "sno": 113,
             "code": "CIL3070",
             "name": "Water Resources Engineering",
             "LTP": "3-0-2",
@@ -905,6 +1018,7 @@
             "Instructor": "Saran Aadhar"
         },
         {
+            "sno": 114,
             "code": "CIL3080",
             "name": "Reinforced Concrete Design",
             "LTP": "3-0-2",
@@ -913,6 +1027,7 @@
             "Instructor": "Tekcham Gishan Singh"
         },
         {
+            "sno": 115,
             "code": "CIL3090",
             "name": "Smart Infrastructure Engineering",
             "LTP": "3-0-0",
@@ -921,6 +1036,7 @@
             "Instructor": "P Ravi Prakash"
         },
         {
+            "sno": 116,
             "code": "CIP3040",
             "name": "Geotechnical Engineering Lab.",
             "LTP": "0-0-2",
@@ -929,6 +1045,7 @@
             "Instructor": "Sarath Chandra Reddy Nallala"
         },
         {
+            "sno": 117,
             "code": "CIL4010",
             "name": "Environmental Science",
             "LTP": "2-0-0",
@@ -937,6 +1054,7 @@
             "Instructor": "Trishikhi Raychoudhury, Debanjan Guha Roy"
         },
         {
+            "sno": 118,
             "code": "CIL7530",
             "name": "AI/ML in Infrastructure Engineering",
             "LTP": "3-0-0",
@@ -945,6 +1063,7 @@
             "Instructor": "Mayank Suman"
         },
         {
+            "sno": 119,
             "code": "CIL4340",
             "name": "Steel Structure Design",
             "LTP": "3-1-0",
@@ -953,6 +1072,7 @@
             "Instructor": "Amit Kumar Rathi"
         },
         {
+            "sno": 120,
             "code": "CIL7390",
             "name": "Climate Change and Impact",
             "LTP": "3-0-0",
@@ -961,6 +1081,7 @@
             "Instructor": "Amit Sharma"
         },
         {
+            "sno": 121,
             "code": "CIL7320",
             "name": "Air Pollution and Control",
             "LTP": "3-0-0",
@@ -969,6 +1090,7 @@
             "Instructor": "Deepika Bhattu"
         },
         {
+            "sno": 122,
             "code": "CIL7630",
             "name": "Finite Element Method",
             "LTP": "3-0-0",
@@ -977,6 +1099,7 @@
             "Instructor": "Shuvajit Mukherjee, Sanhita Das"
         },
         {
+            "sno": 123,
             "code": "CIL4400",
             "name": "Pavement Engineering",
             "LTP": "3-0-0",
@@ -985,6 +1108,7 @@
             "Instructor": "Bhupendra Singh"
         },
         {
+            "sno": 124,
             "code": "CIL7440",
             "name": "Green Buildings and Sustainable Materials",
             "LTP": "3-0-0",
@@ -993,6 +1117,7 @@
             "Instructor": "Anusha S. Basavaraj"
         },
         {
+            "sno": 125,
             "code": "CIL4370",
             "name": "Concrete Technology",
             "LTP": "3-0-3",
@@ -1001,6 +1126,7 @@
             "Instructor": "Yogiraj Sargam"
         },
         {
+            "sno": 126,
             "code": "CIL4410",
             "name": "Urban Transportation Planning",
             "LTP": "3-0-0",
@@ -1009,6 +1135,7 @@
             "Instructor": "Akshay Gupta"
         },
         {
+            "sno": 127,
             "code": "CIL7880",
             "name": "Design of Bridge Structures",
             "LTP": "3-0-0",
@@ -1017,6 +1144,7 @@
             "Instructor": "Tekcham Gishan Singh"
         },
         {
+            "sno": 128,
             "code": "CIL7040",
             "name": "Energy Geomechanics",
             "LTP": "3-0-0",
@@ -1025,6 +1153,7 @@
             "Instructor": "Debanjan Guha Roy"
         },
         {
+            "sno": 129,
             "code": "CIL7080",
             "name": "Pollutant Transport Through Subsurface and In-situ Remediations",
             "LTP": "3-0-0",
@@ -1033,6 +1162,7 @@
             "Instructor": "Trishikhi Raychoudhury"
         },
         {
+            "sno": 130,
             "code": "CIL7090",
             "name": "Wastewater Engineering",
             "LTP": "3-0-0",
@@ -1041,6 +1171,7 @@
             "Instructor": "Monika Dubey"
         },
         {
+            "sno": 131,
             "code": "CIL7070",
             "name": "Environmental Chemistry",
             "LTP": "3-0-0",
@@ -1049,6 +1180,7 @@
             "Instructor": "Monika Dubey"
         },
         {
+            "sno": 132,
             "code": "CIL7470",
             "name": "Foundation Engineering",
             "LTP": "3-0-0",
@@ -1057,6 +1189,7 @@
             "Instructor": "Pradeep Kumar Dammala"
         },
         {
+            "sno": 133,
             "code": "CIL7400",
             "name": "Traffic System and Management",
             "LTP": "3-0-0",
@@ -1065,6 +1198,7 @@
             "Instructor": "Ranju Mohan"
         },
         {
+            "sno": 134,
             "code": "CIL7950",
             "name": "Bridge Material, Construction and Evaluation",
             "LTP": "3-0-0",
@@ -1073,6 +1207,7 @@
             "Instructor": "Yogiraj Sargam"
         },
         {
+            "sno": 135,
             "code": "CIL7670",
             "name": "Prestressed Concrete Structures",
             "LTP": "3-0-0",
@@ -1081,6 +1216,7 @@
             "Instructor": "Anusha S. Basavaraj, Sreejith Krishnan"
         },
         {
+            "sno": 136,
             "code": "CIL4380",
             "name": "Ground Improvement Techniques",
             "LTP": "3-0-0",
@@ -1089,6 +1225,7 @@
             "Instructor": "Sarath Chandra Reddy Nallala"
         },
         {
+            "sno": 137,
             "code": "CIL7840",
             "name": "Mathematics for Civil Engineering",
             "LTP": "3-0-0",
@@ -1097,6 +1234,7 @@
             "Instructor": "Sanhita Das, Shuvajit Mukherjee"
         },
         {
+            "sno": 138,
             "code": "CIL7830",
             "name": "Advanced Solid and Fluid Mechanics",
             "LTP": "3-0-0",
@@ -1105,6 +1243,7 @@
             "Instructor": "Shuvajit Mukherjee, Saran Aadhar"
         },
         {
+            "sno": 139,
             "code": "CIL7870",
             "name": "Analysis of Bridge Structures",
             "LTP": "3-0-0",
@@ -1113,6 +1252,7 @@
             "Instructor": "P Ravi Prakash, Amit Kumar Rathi"
         },
         {
+            "sno": 140,
             "code": "CIL7850",
             "name": "Water Quality and Advanced Treatment Processes",
             "LTP": "3-0-0",
@@ -1121,6 +1261,7 @@
             "Instructor": "Trishikhi Raychoudhury"
         },
         {
+            "sno": 141,
             "code": "CIL7860",
             "name": "Wind Turbine and Field Design",
             "LTP": "3-0-0",
@@ -1129,6 +1270,7 @@
             "Instructor": "Amit Kumar Rathi"
         },
         {
+            "sno": 142,
             "code": "CIN1010",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -1137,6 +1279,7 @@
             "Instructor": "Falak Vats"
         },
         {
+            "sno": 143,
             "code": "CIN2030",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -1145,6 +1288,7 @@
             "Instructor": "Trishikhi Raychoudhury"
         },
         {
+            "sno": 144,
             "code": "CIN3010",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -1153,6 +1297,7 @@
             "Instructor": "Tekcham Gishan Singh"
         },
         {
+            "sno": 145,
             "code": "CIT7020",
             "name": "MTech Thesis Part-2",
             "LTP": "0-0-16",
@@ -1161,6 +1306,7 @@
             "Instructor": "Akshay Gupta"
         },
         {
+            "sno": 146,
             "code": "CIT8960",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -1169,6 +1315,7 @@
             "Instructor": "Bhupendra Singh"
         },
         {
+            "sno": 147,
             "code": "CIT8980",
             "name": "Thesis",
             "LTP": "0-0-6",
@@ -1177,6 +1324,7 @@
             "Instructor": "Bhupendra Singh"
         },
         {
+            "sno": 148,
             "code": "CIT8990",
             "name": "Thesis",
             "LTP": "0-0-12",
@@ -1185,6 +1333,7 @@
             "Instructor": "Bhupendra Singh"
         },
         {
+            "sno": 149,
             "code": "EAL7020",
             "name": "Machine Learning in Energy Systems",
             "LTP": "3-0-0",
@@ -1193,6 +1342,7 @@
             "Instructor": "Dr. Naveen Kethavath"
         },
         {
+            "sno": 150,
             "code": "EAL7030",
             "name": "Energy Storage Technologies",
             "LTP": "3-0-0",
@@ -1201,6 +1351,7 @@
             "Instructor": "Dr. Shobhana Singh"
         },
         {
+            "sno": 151,
             "code": "EAL7320",
             "name": "Solar Energy and Applications",
             "LTP": "3-0-0",
@@ -1209,6 +1360,7 @@
             "Instructor": "Dr. Nikhil Sharma"
         },
         {
+            "sno": 152,
             "code": "EAL7330",
             "name": "Life Cycle Analysis and Sustainable Engineering Concepts",
             "LTP": "3-0-0",
@@ -1217,6 +1369,7 @@
             "Instructor": "Dr. Srijit Biswas"
         },
         {
+            "sno": 153,
             "code": "EAL7340",
             "name": "Selected Topics in Energy Engineering (Dynamic Modelling of Energy Systems)",
             "LTP": "3-0-0",
@@ -1225,6 +1378,7 @@
             "Instructor": "Dr. Anil Kumar"
         },
         {
+            "sno": 154,
             "code": "EAP7020",
             "name": "Energy Engineering Laboratory-II",
             "LTP": "0-0-2",
@@ -1233,6 +1387,7 @@
             "Instructor": "Dr. Nikhil Sharma, Dr. Naveen Kethavath"
         },
         {
+            "sno": 155,
             "code": "",
             "name": "Innovation and IP Management",
             "LTP": "1-0-0",
@@ -1241,6 +1396,7 @@
             "Instructor": ""
         },
         {
+            "sno": 156,
             "code": "EAT8010",
             "name": "Thesis for Ph.D students of Energy and Auto",
             "LTP": "",
@@ -1249,6 +1405,7 @@
             "Instructor": ""
         },
         {
+            "sno": 157,
             "code": "EAL7010",
             "name": "Energy Conversion Technologies",
             "LTP": "3-0-0",
@@ -1257,6 +1414,7 @@
             "Instructor": "Dr. Srijit Biswas"
         },
         {
+            "sno": 158,
             "code": "MEL7970",
             "name": "Engineering Mathematics",
             "LTP": "3-0-0",
@@ -1265,6 +1423,7 @@
             "Instructor": "Dr Ashish Pathak"
         },
         {
+            "sno": 159,
             "code": "BBL1050",
             "name": "Introduction to Bioengineering",
             "LTP": "2-0-2",
@@ -1273,6 +1432,7 @@
             "Instructor": "Pankaj Yadav"
         },
         {
+            "sno": 160,
             "code": "OAE1020",
             "name": "Engineering Design II",
             "LTP": "0-0-2",
@@ -1281,6 +1441,7 @@
             "Instructor": "Indranil Banerjee, Balakumaran Chandrasekhar"
         },
         {
+            "sno": 161,
             "code": "BBN1020",
             "name": "Introduction to Profession",
             "LTP": "0-0-2",
@@ -1289,6 +1450,7 @@
             "Instructor": "Sucharita Dey"
         },
         {
+            "sno": 162,
             "code": "BBL2030",
             "name": "Biophysics and Structural Biology",
             "LTP": "3-0-0",
@@ -1297,6 +1459,7 @@
             "Instructor": "Sudipta Bhattacharyya"
         },
         {
+            "sno": 163,
             "code": "BBL2050",
             "name": "Biology of Cells",
             "LTP": "3-0-0",
@@ -1305,6 +1468,7 @@
             "Instructor": "Amit Kumar Mishra, Neha Jain"
         },
         {
+            "sno": 164,
             "code": "EEL2010",
             "name": "Signals and Systems",
             "LTP": "3-1-0-",
@@ -1313,6 +1477,7 @@
             "Instructor": "Electircal Eng. department"
         },
         {
+            "sno": 165,
             "code": "BBL2070",
             "name": "Analytical Techniques for Bioengineering",
             "LTP": "3-1-0-",
@@ -1321,6 +1486,7 @@
             "Instructor": "Meenakshi Kamaraj"
         },
         {
+            "sno": 166,
             "code": "BBL2080",
             "name": "Quantitative Physiology",
             "LTP": "3-0-0",
@@ -1329,6 +1495,7 @@
             "Instructor": "Vignesh Muralidharan"
         },
         {
+            "sno": 167,
             "code": "BBP2070",
             "name": "Analytical Techniques Lab",
             "LTP": "0-0-6",
@@ -1337,6 +1504,7 @@
             "Instructor": "Dipanjan Roy, Indranil Banerjee, Raviraj Vankayala"
         },
         {
+            "sno": 168,
             "code": "",
             "name": "HSS I",
             "LTP": "3-0-0",
@@ -1345,6 +1513,7 @@
             "Instructor": "SoLA"
         },
         {
+            "sno": 169,
             "code": "BBL3010",
             "name": "Introductory Omics",
             "LTP": "3-0-0",
@@ -1353,6 +1522,7 @@
             "Instructor": "Shankar Manoharan"
         },
         {
+            "sno": 170,
             "code": "BBL3020",
             "name": "Biomaterials Engineering",
             "LTP": "3-0-0",
@@ -1361,6 +1531,7 @@
             "Instructor": "Raviraj Vankayala"
         },
         {
+            "sno": 171,
             "code": "BBL3030",
             "name": "Biophysics & Structural Biology",
             "LTP": "3-0-1",
@@ -1369,6 +1540,7 @@
             "Instructor": "Sudipta Bhattacharyya"
         },
         {
+            "sno": 172,
             "code": "CSL4020",
             "name": "Deep Learning",
             "LTP": "3-0-3",
@@ -1377,6 +1549,7 @@
             "Instructor": "CSE department"
         },
         {
+            "sno": 173,
             "code": "EEL3100",
             "name": "Bioimaging",
             "LTP": "3-0-0",
@@ -1385,6 +1558,7 @@
             "Instructor": "Parag Khobragade"
         },
         {
+            "sno": 174,
             "code": "LAN3020",
             "name": "Professional Ethics II",
             "LTP": "1-0-0",
@@ -1393,6 +1567,7 @@
             "Instructor": "Prasenjeet (SoLA)"
         },
         {
+            "sno": 175,
             "code": "",
             "name": "Humanities IV",
             "LTP": "3-0-0",
@@ -1401,6 +1576,7 @@
             "Instructor": "SoLA"
         },
         {
+            "sno": 176,
             "code": "BBL7070",
             "name": "Microbiomics",
             "LTP": "3-0-0",
@@ -1409,6 +1585,7 @@
             "Instructor": "Ayan Sadhukhan"
         },
         {
+            "sno": 177,
             "code": "BBL4050",
             "name": "Modern Approaches of Drug Designing",
             "LTP": "3-0-0",
@@ -1417,6 +1594,7 @@
             "Instructor": "Surajit Ghosh"
         },
         {
+            "sno": 178,
             "code": "BBL7260",
             "name": "Computational Structural Bioinformatics",
             "LTP": "3-0-0",
@@ -1425,6 +1603,7 @@
             "Instructor": "Sucharita Dey"
         },
         {
+            "sno": 179,
             "code": "BBL7073",
             "name": "Precision P4 Medicine",
             "LTP": "3-0-0",
@@ -1433,6 +1612,7 @@
             "Instructor": "Mitali Mukerji, Ayan Sadhukhan"
         },
         {
+            "sno": 180,
             "code": "BBL7330",
             "name": "Quantitative Physiology",
             "LTP": "3-0-0",
@@ -1441,6 +1621,7 @@
             "Instructor": "Sushmita Jha"
         },
         {
+            "sno": 181,
             "code": "BBL4030",
             "name": "Tissue Engineering",
             "LTP": "3-0-0",
@@ -1449,6 +1630,7 @@
             "Instructor": "Parul Yadav"
         },
         {
+            "sno": 182,
             "code": "BBL4340/EEL4340",
             "name": "Digital Image Processing",
             "LTP": "3-0-0",
@@ -1457,6 +1639,7 @@
             "Instructor": "Dipanjan Roy"
         },
         {
+            "sno": 183,
             "code": "BBL4120",
             "name": "Microbial Remediation and Environmental Bioengineering",
             "LTP": "3-0-0",
@@ -1465,6 +1648,7 @@
             "Instructor": "Meenu Chhabra"
         },
         {
+            "sno": 184,
             "code": "BBL1020",
             "name": "Introduction to Bioengineering",
             "LTP": "3-0-0",
@@ -1473,6 +1657,7 @@
             "Instructor": "Pankaj Yadav"
         },
         {
+            "sno": 185,
             "code": "BBP1010",
             "name": "Introduction to Bioengineering Lab",
             "LTP": "0-0-2",
@@ -1481,6 +1666,7 @@
             "Instructor": "Pankaj Yadav"
         },
         {
+            "sno": 186,
             "code": "LAL2030",
             "name": "Regional literature in translation",
             "LTP": "3-0-0",
@@ -1489,6 +1675,7 @@
             "Instructor": "Sreeedevi D (SoLA)"
         },
         {
+            "sno": 187,
             "code": "EEL1010",
             "name": "Introduction to Electrical Engineering",
             "LTP": "3-0-2",
@@ -1497,6 +1684,7 @@
             "Instructor": "Deepak Fulwani (EE department)"
         },
         {
+            "sno": 188,
             "code": "OSN1040",
             "name": "Social Connect and Responsibilities II",
             "LTP": "0-0-1",
@@ -1505,6 +1693,7 @@
             "Instructor": "Office of student"
         },
         {
+            "sno": 189,
             "code": "BBN1010, BBN2020, BBN3020",
             "name": "Design Practical Experience",
             "LTP": "0-0-4",
@@ -1513,6 +1702,7 @@
             "Instructor": "Ayan Sadhukhan"
         },
         {
+            "sno": 190,
             "code": "OSN1050",
             "name": "Performing Arts II",
             "LTP": "0-0-1",
@@ -1521,6 +1711,7 @@
             "Instructor": "Sunil (SoLA)"
         },
         {
+            "sno": 191,
             "code": "BBL7670",
             "name": "Engineering of Biological Systems",
             "LTP": "3-0-0",
@@ -1529,6 +1720,7 @@
             "Instructor": "Dinesh Kumar Ahirwar"
         },
         {
+            "sno": 192,
             "code": "BBL7660",
             "name": "Imaging Cell Biology",
             "LTP": "3-0-0",
@@ -1537,6 +1729,7 @@
             "Instructor": "Priyanka Singh"
         },
         {
+            "sno": 193,
             "code": "BBL7650",
             "name": "Omics Technologies",
             "LTP": "3-0-0",
@@ -1545,6 +1738,7 @@
             "Instructor": "Balakumaran Chandrasekar"
         },
         {
+            "sno": 194,
             "code": "BBP7660",
             "name": "Bioimaging Laboratory",
             "LTP": "0-0-2",
@@ -1553,6 +1747,7 @@
             "Instructor": "Priyanka Singh"
         },
         {
+            "sno": 195,
             "code": "BBP7650",
             "name": "Next Generation Sequencing Lab",
             "LTP": "0-0-2",
@@ -1561,6 +1756,7 @@
             "Instructor": "Shankar Manoharan"
         },
         {
+            "sno": 196,
             "code": "BBL7630",
             "name": "Advanced Bioengineering",
             "LTP": "3-0-0",
@@ -1569,6 +1765,7 @@
             "Instructor": "Indranil Banerjee"
         },
         {
+            "sno": 197,
             "code": "OAL7010",
             "name": "Innovation and IP Management",
             "LTP": "1-0-0",
@@ -1577,6 +1774,7 @@
             "Instructor": "Manu Kanchan, Deepak Saxena (SME)"
         },
         {
+            "sno": 198,
             "code": "BBT8050",
             "name": "M.Tech Thesis II",
             "LTP": "0-0-16",
@@ -1585,6 +1783,7 @@
             "Instructor": "Sudipta Bhattacharya"
         },
         {
+            "sno": 199,
             "code": "BBT8990",
             "name": "Thesis",
             "LTP": "0-0-32",
@@ -1593,6 +1792,7 @@
             "Instructor": "Indranil Banerjee"
         },
         {
+            "sno": 200,
             "code": "CYL4080",
             "name": "Organic Synthesis",
             "LTP": "3-0-0",
@@ -1601,6 +1801,7 @@
             "Instructor": "Swati Jindal"
         },
         {
+            "sno": 201,
             "code": "CYL4090",
             "name": "Heterocyclic Compounds and Applications",
             "LTP": "3-0-0",
@@ -1609,6 +1810,7 @@
             "Instructor": "Monika Gupta"
         },
         {
+            "sno": 202,
             "code": "CYL4110",
             "name": "Solid State and Material Chemistry",
             "LTP": "3-0-0",
@@ -1617,6 +1819,7 @@
             "Instructor": "Suresh Sarkar"
         },
         {
+            "sno": 203,
             "code": "CYL4120",
             "name": "Inductrial Catalysis",
             "LTP": "3-0-0",
@@ -1625,6 +1828,7 @@
             "Instructor": "Pragati Pandey"
         },
         {
+            "sno": 204,
             "code": "CYL4130",
             "name": "Statistical Thermodynamics",
             "LTP": "3-0-0",
@@ -1633,6 +1837,7 @@
             "Instructor": "Ananya Debnath"
         },
         {
+            "sno": 205,
             "code": "CYL4140",
             "name": "Principles of Spectroscopy",
             "LTP": "3-0-0",
@@ -1641,6 +1846,7 @@
             "Instructor": "Samanwita Pal"
         },
         {
+            "sno": 206,
             "code": "CYP4010",
             "name": "Physical and Computational Chemistry Lab",
             "LTP": "0-0-6",
@@ -1649,6 +1855,7 @@
             "Instructor": "Dibyendu K. Sasmal, Ananya Debnath"
         },
         {
+            "sno": 207,
             "code": "CYL7370",
             "name": "Frontiers in Organometalliic Catalysis",
             "LTP": "3-0-0",
@@ -1657,6 +1864,7 @@
             "Instructor": "Subrata Chakraborty"
         },
         {
+            "sno": 208,
             "code": "CYL7340",
             "name": "Frontiers in Organic Chemistry",
             "LTP": "3-0-0",
@@ -1665,6 +1873,7 @@
             "Instructor": "Sandip Murarka"
         },
         {
+            "sno": 209,
             "code": "CYL7510",
             "name": "Advanced Fluorescence Microscopy Technique and Application",
             "LTP": "3-0-0",
@@ -1673,6 +1882,7 @@
             "Instructor": "Dibyendu K Sasmal"
         },
         {
+            "sno": 210,
             "code": "CYL6110",
             "name": "Supramolecular Chemistry and Applications",
             "LTP": "3-0-0",
@@ -1681,6 +1891,7 @@
             "Instructor": "Mayank Gupta"
         },
         {
+            "sno": 211,
             "code": "CYL7560",
             "name": "Asymmetric Catalysis and Application",
             "LTP": "3-0-0",
@@ -1689,6 +1900,7 @@
             "Instructor": "Nirmal Kumar Rana"
         },
         {
+            "sno": 212,
             "code": "CYL7310",
             "name": "Molecular Dynamics Simulations",
             "LTP": "3-0-0",
@@ -1697,6 +1909,7 @@
             "Instructor": "Milan Hazra"
         },
         {
+            "sno": 213,
             "code": "CYL7570",
             "name": "Crystallography and X-ray Techniques for Chemists",
             "LTP": "3-0-0",
@@ -1705,6 +1918,7 @@
             "Instructor": "Ramesh K Metre Mayank Gupta"
         },
         {
+            "sno": 214,
             "code": "CYL4150",
             "name": "Polymer Material Science",
             "LTP": "3-0-0",
@@ -1713,6 +1927,7 @@
             "Instructor": "Vivek Wakchaure"
         },
         {
+            "sno": 215,
             "code": "QCL7010",
             "name": "Seminal features of Quantum Information Processing",
             "LTP": "3-0-0",
@@ -1721,6 +1936,7 @@
             "Instructor": "Atul Kumar"
         },
         {
+            "sno": 216,
             "code": "CYD6050",
             "name": "Major Project II",
             "LTP": "0-0-10",
@@ -1729,6 +1945,7 @@
             "Instructor": "Vivek Wakchaure"
         },
         {
+            "sno": 217,
             "code": "CYL1010",
             "name": "Chemistry Theory",
             "LTP": "3-0-0",
@@ -1737,6 +1954,7 @@
             "Instructor": "Rahul Gehra (C), Ramesh K. Metre, Sandip Murarka"
         },
         {
+            "sno": 218,
             "code": "CYP1010",
             "name": "Chemistry Laboratory",
             "LTP": "0-0-2",
@@ -1745,6 +1963,7 @@
             "Instructor": "Samanwita Pal (C), Pritam Mahawar, Shyam Banjare"
         },
         {
+            "sno": 219,
             "code": "CYL2150",
             "name": "Chemistry of Engineering Materials",
             "LTP": "3-0-0",
@@ -1753,6 +1972,7 @@
             "Instructor": "Vivek Wakchaure, Suresh Sarkar"
         },
         {
+            "sno": 220,
             "code": "CYL2160",
             "name": "Quantum Computing in Chemistry",
             "LTP": "3-0-0",
@@ -1761,6 +1981,7 @@
             "Instructor": "Atul Kumar, Manikandan Paranjothy"
         },
         {
+            "sno": 221,
             "code": "CYL2170",
             "name": "Principles of Spectroscopy",
             "LTP": "3-0-0",
@@ -1769,6 +1990,7 @@
             "Instructor": "Samanwita Pal"
         },
         {
+            "sno": 222,
             "code": "CYL2180",
             "name": "Entrepreneurship for Chemists",
             "LTP": "3-0-0",
@@ -1777,6 +1999,7 @@
             "Instructor": "Koushambi Mitra"
         },
         {
+            "sno": 223,
             "code": "CYP2110",
             "name": "Inorganic Chemistry Lab",
             "LTP": "0-0-6",
@@ -1785,6 +2008,7 @@
             "Instructor": "Vivek Wakchaure, Amreen Kaur Bains"
         },
         {
+            "sno": 224,
             "code": "CYP2120",
             "name": "Physical and Computational Chemistry Lab",
             "LTP": "0-0-6",
@@ -1793,6 +2017,7 @@
             "Instructor": "Rahul Gehra, Milan Hzara"
         },
         {
+            "sno": 225,
             "code": "CYL3090",
             "name": "Fundamentals of Molecular Spectroscopy",
             "LTP": "3-0-2",
@@ -1801,6 +2026,7 @@
             "Instructor": "Rahul Gera"
         },
         {
+            "sno": 226,
             "code": "CYL3050",
             "name": "Organometallics",
             "LTP": "3-0-0",
@@ -1809,6 +2035,7 @@
             "Instructor": "Ravindra Raut,"
         },
         {
+            "sno": 227,
             "code": "CYL3060",
             "name": "Purification and Characterization of Organic Molecules",
             "LTP": "3-0-0",
@@ -1817,6 +2044,7 @@
             "Instructor": "Hema K"
         },
         {
+            "sno": 228,
             "code": "CYL3070",
             "name": "Chemical Kinetics, Photochemistry, and Theory of Solutions",
             "LTP": "3-0-0",
@@ -1825,6 +2053,7 @@
             "Instructor": "Dibyendu K Sasmal"
         },
         {
+            "sno": 229,
             "code": "CYL3080",
             "name": "Entrepreneurship for Chemists",
             "LTP": "2-0-0",
@@ -1833,6 +2062,7 @@
             "Instructor": "Koushambi Mitra"
         },
         {
+            "sno": 230,
             "code": "CYP3050",
             "name": "Inorganic Chemistry Lab 2",
             "LTP": "0-0-3",
@@ -1841,6 +2071,7 @@
             "Instructor": "Ravindra Raut,"
         },
         {
+            "sno": 231,
             "code": "CYP3070",
             "name": "Physical Chemistry Lab 2",
             "LTP": "0-0-3",
@@ -1849,6 +2080,7 @@
             "Instructor": "Atul Kumar"
         },
         {
+            "sno": 232,
             "code": "CYD3010",
             "name": "BS Project",
             "LTP": "0-0-3",
@@ -1857,6 +2089,7 @@
             "Instructor": "Suresh Sarkar"
         },
         {
+            "sno": 233,
             "code": "",
             "name": "Specialization Elective-I",
             "LTP": "3-0-0",
@@ -1865,6 +2098,7 @@
             "Instructor": ""
         },
         {
+            "sno": 234,
             "code": "",
             "name": "Specialization Elective-II",
             "LTP": "3-0-0",
@@ -1873,6 +2107,7 @@
             "Instructor": ""
         },
         {
+            "sno": 235,
             "code": "CYDXX0",
             "name": "Specialization Project",
             "LTP": "0-0-12",
@@ -1881,6 +2116,7 @@
             "Instructor": "Rohan Diliprao Erande"
         },
         {
+            "sno": 236,
             "code": "CYL1040",
             "name": "General Chemistry 2",
             "LTP": "3-0-2",
@@ -1889,6 +2125,7 @@
             "Instructor": "Nirmal K Rana (C), Atul Kumar, Amreen Bains"
         },
         {
+            "sno": 237,
             "code": "CYL2080",
             "name": "Chemistry of Inorganic Compounds",
             "LTP": "3-0-2",
@@ -1897,6 +2134,7 @@
             "Instructor": "Pritam Mahawar"
         },
         {
+            "sno": 238,
             "code": "CYL2090",
             "name": "Equilibrium Thermodynamics",
             "LTP": "3-0-2",
@@ -1905,6 +2143,7 @@
             "Instructor": "Milan Hzara"
         },
         {
+            "sno": 239,
             "code": "CYL2110",
             "name": "Separation and Structural Elucidation of Organic Compounds",
             "LTP": "3-0-2",
@@ -1913,6 +2152,7 @@
             "Instructor": "Rohan Diliprao Erande"
         },
         {
+            "sno": 240,
             "code": "CYD2010",
             "name": "B.Sc BEd Project",
             "LTP": "3-0-0",
@@ -1921,6 +2161,7 @@
             "Instructor": "Swati Jindal"
         },
         {
+            "sno": 241,
             "code": "CYD3030",
             "name": "Specialized Core Project",
             "LTP": "0-0-4",
@@ -1929,6 +2170,7 @@
             "Instructor": "Swati Jindal"
         },
         {
+            "sno": 242,
             "code": "CYL3170",
             "name": "Organic Synthesis",
             "LTP": "3-0-0",
@@ -1937,6 +2179,7 @@
             "Instructor": "Swati Jindal"
         },
         {
+            "sno": 243,
             "code": "CYL3180",
             "name": "Industrial Catalysis",
             "LTP": "3-0-0",
@@ -1945,6 +2188,7 @@
             "Instructor": "Pragati Pandey"
         },
         {
+            "sno": 244,
             "code": "CYL3190",
             "name": "Heterocyclic Compounds and Application",
             "LTP": "3-0-0",
@@ -1953,6 +2197,7 @@
             "Instructor": "Monika Gupta"
         },
         {
+            "sno": 245,
             "code": "CYL3210",
             "name": "Principles of Spectroscopy",
             "LTP": "3-0-0",
@@ -1961,6 +2206,7 @@
             "Instructor": "Samanwita Pal"
         },
         {
+            "sno": 246,
             "code": "CYL3220",
             "name": "Statistical Thermodynamics",
             "LTP": "3-0-0",
@@ -1969,6 +2215,7 @@
             "Instructor": "Ananya Debenath"
         },
         {
+            "sno": 247,
             "code": "CYL3230",
             "name": "Solid State and Material Chemistry",
             "LTP": "3-0-0",
@@ -1977,6 +2224,7 @@
             "Instructor": "Suresh Sarkar"
         },
         {
+            "sno": 248,
             "code": "CYL7010",
             "name": "Chemistry 1",
             "LTP": "3-0-0",
@@ -1985,6 +2233,7 @@
             "Instructor": "Manikandan Paranjothy (C), Shyam Banjar, Amreen Bains"
         },
         {
+            "sno": 249,
             "code": "CYL7020",
             "name": "Chemistry 2",
             "LTP": "3-0-0",
@@ -1993,6 +2242,7 @@
             "Instructor": "Nirmal K Rana C), Ravindra Raut, Ananya Debenath"
         },
         {
+            "sno": 250,
             "code": "CYL7360",
             "name": "Spectroscopic Determination of Organic Compounds",
             "LTP": "3-0-0",
@@ -2001,6 +2251,7 @@
             "Instructor": "Shyam Kumar Banjare"
         },
         {
+            "sno": 251,
             "code": "CYL7570",
             "name": "Crystallography and X-ray Techniques for Chemists",
             "LTP": "3-0-0",
@@ -2009,6 +2260,7 @@
             "Instructor": "Rakesh Metre, Mayank Gupta"
         },
         {
+            "sno": 252,
             "code": "CYL7420",
             "name": "Characterization Techniques in Inorganic Chemistry",
             "LTP": "3-0-0",
@@ -2017,6 +2269,7 @@
             "Instructor": "Amreen Kaur Bains"
         },
         {
+            "sno": 253,
             "code": "CYL7580",
             "name": "Quantum and Statistical Mechanics and Applications",
             "LTP": "3-0-0",
@@ -2025,6 +2278,7 @@
             "Instructor": "Manikandan Paranjothy (C), Ananya Debenath, Atul Kumar"
         },
         {
+            "sno": 254,
             "code": "OAE1020",
             "name": "Engineering Design-II",
             "LTP": "0-0-2",
@@ -2033,6 +2287,7 @@
             "Instructor": "Swati Jindal, Pritam Mahawar"
         },
         {
+            "sno": 255,
             "code": "CYT8970",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -2041,6 +2296,7 @@
             "Instructor": "Monika Gupta"
         },
         {
+            "sno": 256,
             "code": "CYT8990",
             "name": "Thesis",
             "LTP": "0-0-12",
@@ -2049,6 +2305,7 @@
             "Instructor": "Monika Gupta"
         },
         {
+            "sno": 257,
             "code": "EDL1030",
             "name": "Design and Computational Thinking",
             "LTP": "1-0-4",
@@ -2057,6 +2314,7 @@
             "Instructor": "Sajan Pillai, Romi Banerjee"
         },
         {
+            "sno": 258,
             "code": "MSL1020",
             "name": "Understanding India: Indian Ethos and Knowledge Systems-2",
             "LTP": "2-0-0",
@@ -2065,6 +2323,7 @@
             "Instructor": "Dinesh Joshi"
         },
         {
+            "sno": 259,
             "code": "EDL1020",
             "name": "Teacher and Society",
             "LTP": "2-0-0",
@@ -2073,6 +2332,7 @@
             "Instructor": "Devi Prasad Dash"
         },
         {
+            "sno": 260,
             "code": "EDL2030",
             "name": "Content-cum-pedagogy of Mathematics at the Secondary Stage-1",
             "LTP": "1-0-2",
@@ -2081,6 +2341,7 @@
             "Instructor": "Sumit Kalra"
         },
         {
+            "sno": 261,
             "code": "EDL2020",
             "name": "Content-cum-pedagogy of the Physical Sciences at the Secondary Stage-1",
             "LTP": "1-0-2",
@@ -2089,6 +2350,7 @@
             "Instructor": "Pankaj Chavan"
         },
         {
+            "sno": 262,
             "code": "EDL3050",
             "name": "Content-cum-Pedagogy of Mathematics at the Secondary Stage-3",
             "LTP": "1-0-2",
@@ -2097,6 +2359,7 @@
             "Instructor": "Sheriya Sareen"
         },
         {
+            "sno": 263,
             "code": "EDL3060",
             "name": "Content-cum-Pedagogy of the Physical Sciences at the Secondary Stage-3",
             "LTP": "1-0-2",
@@ -2105,6 +2368,7 @@
             "Instructor": "Sheriya Sareen"
         },
         {
+            "sno": 264,
             "code": "EDL3070",
             "name": "School Observation",
             "LTP": "1-0-2",
@@ -2113,6 +2377,7 @@
             "Instructor": "Soni"
         },
         {
+            "sno": 265,
             "code": "EDL3080",
             "name": "Assessment and Evaluation",
             "LTP": "1-0-2",
@@ -2121,6 +2386,7 @@
             "Instructor": "Deepak Kumar Saxena"
         },
         {
+            "sno": 266,
             "code": "EDL3090",
             "name": "Inclusive Education",
             "LTP": "2-0-0",
@@ -2129,6 +2395,7 @@
             "Instructor": "Suman Dhaka"
         },
         {
+            "sno": 267,
             "code": "EDO8010",
             "name": "Research Proposal",
             "LTP": "0-0-16",
@@ -2137,6 +2404,7 @@
             "Instructor": "Sumit Kalra"
         },
         {
+            "sno": 268,
             "code": "EDO8020",
             "name": "Research Proposal",
             "LTP": "0-0-32",
@@ -2145,6 +2413,7 @@
             "Instructor": "Sumit Kalra"
         },
         {
+            "sno": 269,
             "code": "EDT8900",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -2153,6 +2422,7 @@
             "Instructor": "Sumit Kalra"
         },
         {
+            "sno": 270,
             "code": "MEP1030",
             "name": "Engineering Workshop",
             "LTP": "0-0-2",
@@ -2161,6 +2431,7 @@
             "Instructor": "Dr. Ankur Gupta"
         },
         {
+            "sno": 271,
             "code": "MEL2070",
             "name": "Heat and Mass Transfer",
             "LTP": "3-0-0",
@@ -2169,6 +2440,7 @@
             "Instructor": "Prof Anand Plappally"
         },
         {
+            "sno": 272,
             "code": "MEL2080",
             "name": "Engineering Materials and Processing Techniques",
             "LTP": "3-0-0",
@@ -2177,6 +2449,7 @@
             "Instructor": "Dr. Gopal Gote"
         },
         {
+            "sno": 273,
             "code": "MEL2010",
             "name": "Mechanics of Solids",
             "LTP": "3-1-0",
@@ -2185,6 +2458,7 @@
             "Instructor": "Dr. Nitesh Arora"
         },
         {
+            "sno": 274,
             "code": "MEL2090",
             "name": "Mechanical Measurements and Metrology",
             "LTP": "3-0-0",
@@ -2193,6 +2467,7 @@
             "Instructor": "Dr. Ambuj Kumar Gautam"
         },
         {
+            "sno": 275,
             "code": "MEP2020",
             "name": "Mechanical Measurements and Characterization Lab",
             "LTP": "0-0-8",
@@ -2201,6 +2476,7 @@
             "Instructor": "Dr. Gopal Gote, Dr Nipun Arora, Dr. Nitesh Arora"
         },
         {
+            "sno": 276,
             "code": "MEN1010",
             "name": "Design/Practical Experience-I",
             "LTP": "0-0-4",
@@ -2209,6 +2485,7 @@
             "Instructor": "Dr. Rajit Ranjan (FA-2nd Year)"
         },
         {
+            "sno": 277,
             "code": "MEL3060",
             "name": "Design of Machine Elements",
             "LTP": "3-0-2",
@@ -2217,6 +2494,7 @@
             "Instructor": "Dr. Barun Pratiher"
         },
         {
+            "sno": 278,
             "code": "MEL3090",
             "name": "Smart Manufacturing",
             "LTP": "2-0-2",
@@ -2225,6 +2503,7 @@
             "Instructor": "Prof Kaushal Desai"
         },
         {
+            "sno": 279,
             "code": "MEL3070",
             "name": "Thermofluids Engineering",
             "LTP": "3-1-0",
@@ -2233,6 +2512,7 @@
             "Instructor": "Dr Sudipto Mukhopadhyay"
         },
         {
+            "sno": 280,
             "code": "MEL3080",
             "name": "Control of Mechanical Systems",
             "LTP": "3-0-4",
@@ -2241,6 +2521,7 @@
             "Instructor": "Prof Suril V Shah"
         },
         {
+            "sno": 281,
             "code": "MEP3030",
             "name": "Machining and Automated Manufacturing Lab",
             "LTP": "0-0-2",
@@ -2249,6 +2530,7 @@
             "Instructor": "Dr. Gourhari Ghosh"
         },
         {
+            "sno": 282,
             "code": "MEN2020",
             "name": "Design/Practical Experience-II",
             "LTP": "0-0-4",
@@ -2257,6 +2539,7 @@
             "Instructor": "Dr. Amrita Puri (FA-3rd Year)"
         },
         {
+            "sno": 283,
             "code": "MEN3010",
             "name": "Design/Practical Experience-III",
             "LTP": "0-0-4",
@@ -2265,6 +2548,7 @@
             "Instructor": "Dr. Hardik Kothadia (FA-4th Year)"
         },
         {
+            "sno": 284,
             "code": "MEL4220",
             "name": "Basics of Finite Element Analysis",
             "LTP": "3-0-0",
@@ -2273,6 +2557,7 @@
             "Instructor": "Dr. Atul Kumar Sharma"
         },
         {
+            "sno": 285,
             "code": "ME7230",
             "name": "Engineering Fracture Mechanics",
             "LTP": "3-0-0",
@@ -2281,6 +2566,7 @@
             "Instructor": "Dr. Hirshikesh"
         },
         {
+            "sno": 286,
             "code": "MEL4050",
             "name": "Refrigeration and Air-conditioning",
             "LTP": "3-0-0",
@@ -2289,6 +2575,7 @@
             "Instructor": "Dr Anil Kumar"
         },
         {
+            "sno": 287,
             "code": "MEL7150",
             "name": "Power Plant Engineering",
             "LTP": "3-0-0",
@@ -2297,6 +2584,7 @@
             "Instructor": "Dr Hardik Kothadia"
         },
         {
+            "sno": 288,
             "code": "MEL6010",
             "name": "Porous Media Flows and Applications",
             "LTP": "3-0-0",
@@ -2305,6 +2593,7 @@
             "Instructor": "Dr Pratyaksh Karan"
         },
         {
+            "sno": 289,
             "code": "MEL7760",
             "name": "Sports Biomechanics",
             "LTP": "3-0-0",
@@ -2313,6 +2602,7 @@
             "Instructor": "Dr. Barun Partiher"
         },
         {
+            "sno": 290,
             "code": "MEL7710",
             "name": "Conduction and Radiation",
             "LTP": "3-0-0",
@@ -2321,6 +2611,7 @@
             "Instructor": "Dr Nipun Arora"
         },
         {
+            "sno": 291,
             "code": "MEL7720",
             "name": "Combustion Technology",
             "LTP": "3-0-0",
@@ -2329,6 +2620,7 @@
             "Instructor": "Dr Sudipto Mukhopadhyay"
         },
         {
+            "sno": 292,
             "code": "MEL7730",
             "name": "Computer-Aided Manufacturing",
             "LTP": "3-0-0",
@@ -2337,6 +2629,7 @@
             "Instructor": "Prof. Kaushal Desai"
         },
         {
+            "sno": 293,
             "code": "MEL7740",
             "name": "Convective Heat and Mass Transfer",
             "LTP": "3-0-0",
@@ -2345,6 +2638,7 @@
             "Instructor": "Dr Ashish Pathak"
         },
         {
+            "sno": 294,
             "code": "MEL7240",
             "name": "AI, ML, and Big Data for Mechanics and Design",
             "LTP": "3-0-0",
@@ -2353,6 +2647,7 @@
             "Instructor": "Dr. Amrita Puri"
         },
         {
+            "sno": 295,
             "code": "MEL7770",
             "name": "Artificial Intelligence for Manufacturing Applications",
             "LTP": "3-0-0",
@@ -2361,6 +2656,7 @@
             "Instructor": "Dr. Rajit Ranjan"
         },
         {
+            "sno": 296,
             "code": "MEL7690",
             "name": "Machine Learning for Thermofluids",
             "LTP": "3-0-0",
@@ -2369,6 +2665,7 @@
             "Instructor": "Dr. Harshal Akolekar"
         },
         {
+            "sno": 297,
             "code": "MEL4430",
             "name": "Computer Aided Design",
             "LTP": "3-0-2",
@@ -2377,6 +2674,7 @@
             "Instructor": "Dr. Babu Ranjan Thakur"
         },
         {
+            "sno": 298,
             "code": "MEL7770",
             "name": "Artificial Intelligence for Manufacturing Applications",
             "LTP": "3-0-0",
@@ -2385,6 +2683,7 @@
             "Instructor": "Dr. Rajit Ranjan"
         },
         {
+            "sno": 299,
             "code": "MEL7780",
             "name": "Conventional and Advanced Manufacturing Processes",
             "LTP": "3-0-0",
@@ -2393,6 +2692,7 @@
             "Instructor": "Dr. Gourhari Ghosh"
         },
         {
+            "sno": 300,
             "code": "MET7020",
             "name": "M.Tech. Thesis",
             "LTP": "0-0-16",
@@ -2401,6 +2701,7 @@
             "Instructor": "Dr Roshan K Hota"
         },
         {
+            "sno": 301,
             "code": "MEL7490",
             "name": "Theory of Arc Welding",
             "LTP": "3-0-0",
@@ -2409,6 +2710,7 @@
             "Instructor": "Dr. Chandan Pandey"
         },
         {
+            "sno": 302,
             "code": "MEL7330",
             "name": "Additive Manufacturing",
             "LTP": "3-0-0",
@@ -2417,6 +2719,7 @@
             "Instructor": "Dr. Mrityunjay Doddamani"
         },
         {
+            "sno": 303,
             "code": "MEL7250",
             "name": "Materials Design and Evaluation Techniques",
             "LTP": "3-0-0",
@@ -2425,6 +2728,7 @@
             "Instructor": "Dr. Rahul"
         },
         {
+            "sno": 304,
             "code": "MEL7790",
             "name": "Advanced Mechanical Design",
             "LTP": "3-0-0",
@@ -2433,6 +2737,7 @@
             "Instructor": "Dr. Hirshikesh"
         },
         {
+            "sno": 305,
             "code": "MEL7810",
             "name": "Dynamics and Vibrations of Mechanical systems",
             "LTP": "3-0-0",
@@ -2441,6 +2746,7 @@
             "Instructor": "Dr. Ravindra B."
         },
         {
+            "sno": 306,
             "code": "MEL7760",
             "name": "Sports Biomechanics",
             "LTP": "3-0-0",
@@ -2449,6 +2755,7 @@
             "Instructor": "Dr. Barun Pratiher"
         },
         {
+            "sno": 307,
             "code": "MEL7230",
             "name": "Engineering Fracture Mechanics",
             "LTP": "3-0-0",
@@ -2457,6 +2764,7 @@
             "Instructor": "Dr. Hirshikesh"
         },
         {
+            "sno": 308,
             "code": "MEL7280",
             "name": "Theory of elasticity",
             "LTP": "3-0-0",
@@ -2465,6 +2773,7 @@
             "Instructor": "Dr. Atul Kumar Sharma"
         },
         {
+            "sno": 309,
             "code": "MEL7240",
             "name": "AI, ML, and Big Data for Mechanics and Design",
             "LTP": "3-0-0",
@@ -2473,6 +2782,7 @@
             "Instructor": "Dr. Amrita Puri"
         },
         {
+            "sno": 310,
             "code": "MEL7820",
             "name": "Experimental and Computational Techniques",
             "LTP": "3-0-0",
@@ -2481,6 +2791,7 @@
             "Instructor": "Dr Pratyaksh Karan"
         },
         {
+            "sno": 311,
             "code": "MEP7070",
             "name": "Thermo-Fluids Engineering Lab",
             "LTP": "0-0-2",
@@ -2489,6 +2800,7 @@
             "Instructor": "Dr Shrutidhara Sarma"
         },
         {
+            "sno": 312,
             "code": "MEL7890",
             "name": "Engineering Thermodynamics",
             "LTP": "3-0-0",
@@ -2497,6 +2809,7 @@
             "Instructor": "Prof Prodyut Chakraborty"
         },
         {
+            "sno": 313,
             "code": "MEL7420",
             "name": "Nanosensors",
             "LTP": "3-0-0",
@@ -2505,6 +2818,7 @@
             "Instructor": "Dr Shrutidhara Sarma"
         },
         {
+            "sno": 314,
             "code": "MEL7550",
             "name": "Turbulent Flows",
             "LTP": "3-0-0",
@@ -2513,6 +2827,7 @@
             "Instructor": "Dr Gagan Kewalramani"
         },
         {
+            "sno": 315,
             "code": "MEL7690",
             "name": "Machine Learning in ThermoFluids",
             "LTP": "3-0-0",
@@ -2521,6 +2836,7 @@
             "Instructor": "Dr Harshal Akolekar"
         },
         {
+            "sno": 316,
             "code": "MEL7940",
             "name": "Probabilistic methods in Engineering Design",
             "LTP": "3-0-0",
@@ -2529,6 +2845,7 @@
             "Instructor": "Prof Anand Plappally"
         },
         {
+            "sno": 317,
             "code": "MEL780J0",
             "name": "Special Topics",
             "LTP": "3-0-0",
@@ -2537,6 +2854,7 @@
             "Instructor": "Dr Pratyaksh Karan"
         },
         {
+            "sno": 318,
             "code": "MEL7040",
             "name": "Incompressible Fluid Flow",
             "LTP": "3-0-0",
@@ -2545,6 +2863,7 @@
             "Instructor": "Dr Nipun Arora"
         },
         {
+            "sno": 319,
             "code": "MEL7060",
             "name": "Applied Heat and Mass Transfer",
             "LTP": "3-0-0",
@@ -2553,6 +2872,7 @@
             "Instructor": "Prof Prodyut Chakraborty"
         },
         {
+            "sno": 320,
             "code": "RML7220",
             "name": "Mobile Robots",
             "LTP": "3-0-0",
@@ -2561,6 +2881,7 @@
             "Instructor": "Dr Riby Abraham Boby"
         },
         {
+            "sno": 321,
             "code": "MEL7730",
             "name": "Computer-Aided Manufacturing",
             "LTP": "3-0-0",
@@ -2569,6 +2890,7 @@
             "Instructor": "Prof Kaushal Desai"
         },
         {
+            "sno": 322,
             "code": "RML7120",
             "name": "Advanced Robotic Manipulation",
             "LTP": "3-0-0",
@@ -2577,6 +2899,7 @@
             "Instructor": "Dr Roshan K. Hota"
         },
         {
+            "sno": 323,
             "code": "MEL7080",
             "name": "Robotics",
             "LTP": "3-0-2",
@@ -2585,6 +2908,7 @@
             "Instructor": "Dr Roshan K Hota"
         },
         {
+            "sno": 324,
             "code": "RML7050",
             "name": "Mathematics for Robotics",
             "LTP": "3-0-0",
@@ -2593,6 +2917,7 @@
             "Instructor": "Prof Suril V. Shah"
         },
         {
+            "sno": 325,
             "code": "MET8970",
             "name": "PhD Thesis",
             "LTP": "0-0-16",
@@ -2601,6 +2926,7 @@
             "Instructor": "Dr. Gopal D Gote"
         },
         {
+            "sno": 326,
             "code": "MTL2060",
             "name": "Kinetics of Materials",
             "LTP": "3-0-0",
@@ -2609,6 +2935,7 @@
             "Instructor": "Lalit"
         },
         {
+            "sno": 327,
             "code": "MTL2070",
             "name": "Materials for Functional Applications",
             "LTP": "3-0-0",
@@ -2617,6 +2944,7 @@
             "Instructor": "Pranay Ranjan"
         },
         {
+            "sno": 328,
             "code": "MTL2020",
             "name": "Materials for Energy Conversion and Storage",
             "LTP": "3-0-0",
@@ -2625,6 +2953,7 @@
             "Instructor": "Srijan Sengupta"
         },
         {
+            "sno": 329,
             "code": "MTL2090",
             "name": "Transport Phenomena in Materials",
             "LTP": "3-0-0",
@@ -2633,6 +2962,7 @@
             "Instructor": "Sumeet Rajesh Khanna"
         },
         {
+            "sno": 330,
             "code": "MTL2080",
             "name": "Mechanical Behaviour of Materials",
             "LTP": "3-0-0",
@@ -2641,6 +2971,7 @@
             "Instructor": "Nitin Kumar Sharma"
         },
         {
+            "sno": 331,
             "code": "MTP2040",
             "name": "Materials for Functional Applications Lab",
             "LTP": "0-0-4",
@@ -2649,6 +2980,7 @@
             "Instructor": "Srijan Sengupta & Jitendra Kumar"
         },
         {
+            "sno": 332,
             "code": "MTL3050",
             "name": "Computational Modelling of Materials",
             "LTP": "3-0-0",
@@ -2657,6 +2989,7 @@
             "Instructor": "Amitava Banerjee"
         },
         {
+            "sno": 333,
             "code": "MTL3060",
             "name": "Materials Processing and Manufacturing",
             "LTP": "3-0-0",
@@ -2665,6 +2998,7 @@
             "Instructor": "Jaiveer Singh"
         },
         {
+            "sno": 334,
             "code": "MTL3070",
             "name": "Extraction of Non-Ferrous Metals",
             "LTP": "3-0-0",
@@ -2673,6 +3007,7 @@
             "Instructor": "Abhay Gupta"
         },
         {
+            "sno": 335,
             "code": "MTL3080",
             "name": "Iron and Steel Making",
             "LTP": "3-0-0",
@@ -2681,6 +3016,7 @@
             "Instructor": "Saurabh Nene"
         },
         {
+            "sno": 336,
             "code": "MTL3090",
             "name": "Smart Materials",
             "LTP": "3-0-0",
@@ -2689,6 +3025,7 @@
             "Instructor": "Shipra Bajpai"
         },
         {
+            "sno": 337,
             "code": "MTP3040",
             "name": "Computational Modelling of Materials Lab",
             "LTP": "0-0-2",
@@ -2697,6 +3034,7 @@
             "Instructor": "Amitava Banerjee"
         },
         {
+            "sno": 338,
             "code": "MTP3060",
             "name": "Materials Processing and Manufacturing Lab",
             "LTP": "0-0-3",
@@ -2705,6 +3043,7 @@
             "Instructor": "Jaiveer Singh"
         },
         {
+            "sno": 339,
             "code": "MTL4030",
             "name": "Degradation and Failure of Materials",
             "LTP": "3-0-0",
@@ -2713,6 +3052,7 @@
             "Instructor": "Abir Bhattacharyya"
         },
         {
+            "sno": 340,
             "code": "MTL4340",
             "name": "Synthesis and Processing of Semiconductors and 2D materials",
             "LTP": "3-0-0",
@@ -2721,6 +3061,7 @@
             "Instructor": "Pranay Ranjan"
         },
         {
+            "sno": 341,
             "code": "MTL7440",
             "name": "High Temperature Materials",
             "LTP": "3-0-0",
@@ -2729,6 +3070,7 @@
             "Instructor": "Nitin Kumar Sharma"
         },
         {
+            "sno": 342,
             "code": "MTL7490",
             "name": "Processing and Engineering Application of Magnetic Materials",
             "LTP": "3-0-0",
@@ -2737,6 +3079,7 @@
             "Instructor": "Devendra Singh Negi"
         },
         {
+            "sno": 343,
             "code": "MTL7680",
             "name": "Advanced Transmission Electron Microscopy",
             "LTP": "3-0-0",
@@ -2745,6 +3088,7 @@
             "Instructor": "Devendra Singh Negi"
         },
         {
+            "sno": 344,
             "code": "MTL7160",
             "name": "Fracture and Fatigue",
             "LTP": "3-0-0",
@@ -2753,6 +3097,7 @@
             "Instructor": "Abir Bhattacharyya"
         },
         {
+            "sno": 345,
             "code": "MTL7340",
             "name": "Thermo Mechanical Processing",
             "LTP": "3-0-0",
@@ -2761,6 +3106,7 @@
             "Instructor": "Lalit"
         },
         {
+            "sno": 346,
             "code": "MTL7640",
             "name": "Computational Modelling in Materials Engineering",
             "LTP": "2-0-2",
@@ -2769,6 +3115,7 @@
             "Instructor": "Appala Naidu"
         },
         {
+            "sno": 347,
             "code": "MTL7760",
             "name": "Solar Cell Materials and Devices",
             "LTP": "3-0-0",
@@ -2777,6 +3124,7 @@
             "Instructor": "Ravi Prakash Srivastava"
         },
         {
+            "sno": 348,
             "code": "MTL7110",
             "name": "Solidification of Metals and Alloys",
             "LTP": "3-0-0",
@@ -2785,6 +3133,7 @@
             "Instructor": "Saurabh Nene"
         },
         {
+            "sno": 349,
             "code": "MTL7280",
             "name": "Fundamentals and applications of battery materials",
             "LTP": "3-0-0",
@@ -2793,6 +3142,7 @@
             "Instructor": "Debasmita Dwibedi"
         },
         {
+            "sno": 350,
             "code": "MTL7060",
             "name": "Advanced Phase transformations",
             "LTP": "3-0-0",
@@ -2801,6 +3151,7 @@
             "Instructor": "Sk Md Hasan"
         },
         {
+            "sno": 351,
             "code": "MTL7150",
             "name": "Functional Materials",
             "LTP": "3-0-0",
@@ -2809,6 +3160,7 @@
             "Instructor": "Pranay Ranjan"
         },
         {
+            "sno": 352,
             "code": "MTL7300",
             "name": "Computational Electrochemistry and AI-driven Battery Design & Diagnostics",
             "LTP": "3-0-0",
@@ -2817,6 +3169,7 @@
             "Instructor": "Amitava Banerjee"
         },
         {
+            "sno": 353,
             "code": "MTL7500",
             "name": "Battery Regulatory & Safety Practices",
             "LTP": "3-0-0",
@@ -2825,6 +3178,7 @@
             "Instructor": "Srijan Sengupta"
         },
         {
+            "sno": 354,
             "code": "MTL7610",
             "name": "Composite Mechanics and Performance Evaluation",
             "LTP": "3-0-0",
@@ -2833,6 +3187,7 @@
             "Instructor": "Anurag Sharma"
         },
         {
+            "sno": 355,
             "code": "MTL7620",
             "name": "Advanced Battery Chemistry for Large-Scale Energy Storage",
             "LTP": "3-0-0",
@@ -2841,6 +3196,7 @@
             "Instructor": "Srijan Sengupta"
         },
         {
+            "sno": 356,
             "code": "MTL7630",
             "name": "Battery Management Systems",
             "LTP": "3-0-0",
@@ -2849,6 +3205,7 @@
             "Instructor": "Debasmita Dwibedi"
         },
         {
+            "sno": 357,
             "code": "MTL7600",
             "name": "Solid-State Batteries",
             "LTP": "3-0-0",
@@ -2857,6 +3214,7 @@
             "Instructor": "Ravi Prakash Srivastava"
         },
         {
+            "sno": 358,
             "code": "MTL7710",
             "name": "Ceramic Matrix Composites",
             "LTP": "3-0-0",
@@ -2865,6 +3223,7 @@
             "Instructor": "Shipra Bajpai"
         },
         {
+            "sno": 359,
             "code": "MTL7720",
             "name": "Functional Nanocomposites and Hybrid Composites",
             "LTP": "3-0-0",
@@ -2873,6 +3232,7 @@
             "Instructor": "Vikramsingh Thakur"
         },
         {
+            "sno": 360,
             "code": "MTL7730",
             "name": "Machining and Tribology of Composites",
             "LTP": "3-0-0",
@@ -2881,6 +3241,7 @@
             "Instructor": "Shipra Bajpai"
         },
         {
+            "sno": 361,
             "code": "MTL7740",
             "name": "Advanced Composite Design & Analysis",
             "LTP": "3-0-0",
@@ -2889,6 +3250,7 @@
             "Instructor": "Anurag Sharma"
         },
         {
+            "sno": 362,
             "code": "MTT7020",
             "name": "M.Tech. Thesis Part 2",
             "LTP": "0-0-16",
@@ -2897,6 +3259,7 @@
             "Instructor": "Nitin Kumar Sharma"
         },
         {
+            "sno": 363,
             "code": "MTT7030",
             "name": "M.Tech. Thesis - Part Time",
             "LTP": "0-0-12",
@@ -2905,6 +3268,7 @@
             "Instructor": "Nitin Kumar Sharma"
         },
         {
+            "sno": 364,
             "code": "MTT8980",
             "name": "Thesis",
             "LTP": "0-0-6",
@@ -2913,6 +3277,7 @@
             "Instructor": "Saurabh Nene"
         },
         {
+            "sno": 365,
             "code": "MTT8990",
             "name": "Thesis",
             "LTP": "0-0-12",
@@ -2921,6 +3286,7 @@
             "Instructor": "Saurabh Nene"
         },
         {
+            "sno": 366,
             "code": "MTT8970",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -2929,6 +3295,7 @@
             "Instructor": "Saurabh Nene"
         },
         {
+            "sno": 367,
             "code": "MTN1010",
             "name": "Design Practical Experience",
             "LTP": "0-0-4",
@@ -2937,6 +3304,7 @@
             "Instructor": "Lalit"
         },
         {
+            "sno": 368,
             "code": "MTN2020",
             "name": "Design Practical Experience",
             "LTP": "0-0-4",
@@ -2945,6 +3313,7 @@
             "Instructor": "Sk Md Hasan"
         },
         {
+            "sno": 369,
             "code": "MTN3010",
             "name": "Design Practical Experience",
             "LTP": "0-0-4",
@@ -2953,6 +3322,7 @@
             "Instructor": "Amitava Banerjee"
         },
         {
+            "sno": 370,
             "code": "SHL7420",
             "name": "Surgical device development",
             "LTP": "2-0-2",
@@ -2961,6 +3331,7 @@
             "Instructor": "Dr. Raviraj Vankayala"
         },
         {
+            "sno": 371,
             "code": "SHL7480",
             "name": "Point of care diagnostics",
             "LTP": "2-0-2",
@@ -2969,6 +3340,7 @@
             "Instructor": "Dr. Akshay Moudgil"
         },
         {
+            "sno": 372,
             "code": "SHL7340",
             "name": "Imaging Applications in Healthcare",
             "LTP": "3-0-0",
@@ -2977,6 +3349,7 @@
             "Instructor": "Dr. Parag Khobragade"
         },
         {
+            "sno": 373,
             "code": "SHL7170",
             "name": "Tissue Engineering: From bench to clinics",
             "LTP": "3-0-0",
@@ -2985,6 +3358,7 @@
             "Instructor": "Dr. Meenakshi Kamaraj"
         },
         {
+            "sno": 374,
             "code": "SHL7360",
             "name": "Personalized medicine/ Molecular techniques for precision medicine",
             "LTP": "2-0-2",
@@ -2993,6 +3367,7 @@
             "Instructor": "Dr. Raviraj Vankayala"
         },
         {
+            "sno": 375,
             "code": "SHL7490",
             "name": "Plasma Medicine",
             "LTP": "2-0-0",
@@ -3001,6 +3376,7 @@
             "Instructor": "Dr. Ram Prakash"
         },
         {
+            "sno": 376,
             "code": "SHD7010",
             "name": "Masters Project",
             "LTP": "0-0-18",
@@ -3009,6 +3385,7 @@
             "Instructor": "Dr. Jayant Kumar Mohanta"
         },
         {
+            "sno": 377,
             "code": "SHD7030",
             "name": "Masters Project",
             "LTP": "0-0-30",
@@ -3017,6 +3394,7 @@
             "Instructor": "Dr. Jayant Kumar Mohanta"
         },
         {
+            "sno": 378,
             "code": "SHN7010",
             "name": "Bioethics and Regulatory Practices",
             "LTP": "1-0-0",
@@ -3025,6 +3403,7 @@
             "Instructor": "Dr. Raviraj Vankayala"
         },
         {
+            "sno": 379,
             "code": "SHT8990",
             "name": "Thesis",
             "LTP": "0-0-24",
@@ -3033,6 +3412,7 @@
             "Instructor": "Dr. Bhivraj Suthar"
         },
         {
+            "sno": 380,
             "code": "SHT8950",
             "name": "Thesis",
             "LTP": "0-0-32",
@@ -3041,6 +3421,7 @@
             "Instructor": "Dr. Bhivraj Suthar"
         },
         {
+            "sno": 381,
             "code": "LAL1170",
             "name": "Literature and Technology",
             "LTP": "3-0-0",
@@ -3049,6 +3430,7 @@
             "Instructor": "Anupama Mohan"
         },
         {
+            "sno": 382,
             "code": "LAL1180",
             "name": "Leadership and Workplace Behavior",
             "LTP": "3-0-0",
@@ -3057,6 +3439,7 @@
             "Instructor": "Ankita Sharma"
         },
         {
+            "sno": 383,
             "code": "LAL1200",
             "name": "Health and Technology",
             "LTP": "3-0-0",
@@ -3065,6 +3448,7 @@
             "Instructor": "Alok"
         },
         {
+            "sno": 384,
             "code": "LAL1150",
             "name": "Science, Technology, and Society",
             "LTP": "3-0-0",
@@ -3073,6 +3457,7 @@
             "Instructor": "Rachel"
         },
         {
+            "sno": 385,
             "code": "LAL1160",
             "name": "Indian Society",
             "LTP": "3-0-0",
@@ -3081,6 +3466,7 @@
             "Instructor": "Sherin"
         },
         {
+            "sno": 386,
             "code": "LAL1190",
             "name": "Human Development and Technology",
             "LTP": "3-0-0",
@@ -3089,6 +3475,7 @@
             "Instructor": "Bhaskar"
         },
         {
+            "sno": 387,
             "code": "LAL 4110",
             "name": "Basics of Leadership",
             "LTP": "3-0-0",
@@ -3097,6 +3484,7 @@
             "Instructor": "Gurujegan Murugesan"
         },
         {
+            "sno": 388,
             "code": "LAL4650",
             "name": "Engineering Psychology",
             "LTP": "3-0-0",
@@ -3105,6 +3493,7 @@
             "Instructor": "Suman Dhaka"
         },
         {
+            "sno": 389,
             "code": "LAL4050",
             "name": "Critical Thinking",
             "LTP": "3-0-0",
@@ -3113,6 +3502,7 @@
             "Instructor": "Sreedevi D"
         },
         {
+            "sno": 390,
             "code": "LAL4030",
             "name": "Disaster Risk Reduction and Management",
             "LTP": "3-0-0",
@@ -3121,6 +3511,7 @@
             "Instructor": "Farhat Naz"
         },
         {
+            "sno": 391,
             "code": "LAL4360",
             "name": "Political and Culutral Ecology",
             "LTP": "3-0-0",
@@ -3129,6 +3520,7 @@
             "Instructor": "Vidya Sarveswaran"
         },
         {
+            "sno": 392,
             "code": "HSL4010",
             "name": "Fundamentals of Logic",
             "LTP": "3-0-0",
@@ -3137,6 +3529,7 @@
             "Instructor": "Hari Narayanan"
         },
         {
+            "sno": 393,
             "code": "HSL4350",
             "name": "Gandhian Thought",
             "LTP": "3-0-0",
@@ -3145,6 +3538,7 @@
             "Instructor": "George K.J"
         },
         {
+            "sno": 394,
             "code": "LAL6410",
             "name": "Archiving and Databases",
             "LTP": "3-0-0",
@@ -3153,6 +3547,7 @@
             "Instructor": "Soni"
         },
         {
+            "sno": 395,
             "code": "LAP6040",
             "name": "Archiving and Digital Publishing Lab",
             "LTP": "0-0-4",
@@ -3161,6 +3556,7 @@
             "Instructor": "Natasa and Soni"
         },
         {
+            "sno": 396,
             "code": "LAL6380",
             "name": "Digital Publishing",
             "LTP": "3-0-0",
@@ -3169,6 +3565,7 @@
             "Instructor": "Natasa"
         },
         {
+            "sno": 397,
             "code": "LAL6390",
             "name": "New Media Studies",
             "LTP": "3-0-0",
@@ -3177,6 +3574,7 @@
             "Instructor": "Tonisha"
         },
         {
+            "sno": 398,
             "code": "LAL6370",
             "name": "Methods and Methodologies in Digital Humanities",
             "LTP": "3-0-0",
@@ -3185,6 +3583,7 @@
             "Instructor": "Natasa"
         },
         {
+            "sno": 399,
             "code": "LAL6280",
             "name": "AI and ML for Social Sciences & Humanities",
             "LTP": "3-0-0",
@@ -3193,6 +3592,7 @@
             "Instructor": "Prasenjeet, Sheriya"
         },
         {
+            "sno": 400,
             "code": "LAL6420",
             "name": "Analysis of Social media networks",
             "LTP": "3-0-0",
@@ -3201,6 +3601,7 @@
             "Instructor": "Romi"
         },
         {
+            "sno": 401,
             "code": "LAP6030",
             "name": "AI & ML Lab",
             "LTP": "0-0-2",
@@ -3209,6 +3610,7 @@
             "Instructor": "Prasenjeet"
         },
         {
+            "sno": 402,
             "code": "OAL7020",
             "name": "Foundations of IPR",
             "LTP": "1-0-0",
@@ -3217,6 +3619,7 @@
             "Instructor": "Manu Kanchan"
         },
         {
+            "sno": 403,
             "code": "DHD7020",
             "name": "Project 2",
             "LTP": "0-0-10",
@@ -3225,6 +3628,7 @@
             "Instructor": "Tonisha Guin"
         },
         {
+            "sno": 404,
             "code": "LAL6270",
             "name": "Applied Economic Foundations for Social Sciences",
             "LTP": "3-0-0",
@@ -3233,6 +3637,7 @@
             "Instructor": "Gopa"
         },
         {
+            "sno": 405,
             "code": "LAL6130",
             "name": "Introduction to Policy Studies",
             "LTP": "3-0-0",
@@ -3241,6 +3646,7 @@
             "Instructor": "Farhat Naz"
         },
         {
+            "sno": 406,
             "code": "LAL6070",
             "name": "Social Realities",
             "LTP": "3-0-0",
@@ -3249,6 +3655,7 @@
             "Instructor": "Prasenjeet"
         },
         {
+            "sno": 407,
             "code": "LAL6260",
             "name": "Health and Society",
             "LTP": "3-0-0",
@@ -3257,6 +3664,7 @@
             "Instructor": "Alok"
         },
         {
+            "sno": 408,
             "code": "LAL6250",
             "name": "Computational Methods in Indian Knowledge Systems",
             "LTP": "3-0-0",
@@ -3265,6 +3673,7 @@
             "Instructor": "Dinesh Mohan Joshi"
         },
         {
+            "sno": 409,
             "code": "LAL6280",
             "name": "AI and Machine Learning for Social Sciences & Humanities",
             "LTP": "3-0-0",
@@ -3273,6 +3682,7 @@
             "Instructor": "Prasenjeet, Sheriya"
         },
         {
+            "sno": 410,
             "code": "LAL6200",
             "name": "Video games and Society",
             "LTP": "3-0-0",
@@ -3281,6 +3691,7 @@
             "Instructor": "Rachel"
         },
         {
+            "sno": 411,
             "code": "LAD7050",
             "name": "Project",
             "LTP": "0-0-0-15",
@@ -3289,6 +3700,7 @@
             "Instructor": "Bhaskar"
         },
         {
+            "sno": 412,
             "code": "LAP4120",
             "name": "Vocal Music",
             "LTP": "0-0-6",
@@ -3297,6 +3709,7 @@
             "Instructor": "Bhaswati Sarma"
         },
         {
+            "sno": 413,
             "code": "LAL1060",
             "name": "Language-2-English",
             "LTP": "3-0-0",
@@ -3305,6 +3718,7 @@
             "Instructor": "Kanak Yadav"
         },
         {
+            "sno": 414,
             "code": "LAL2210",
             "name": "Philosophical and Sociological Perspectives in Education-1",
             "LTP": "3-0-2",
@@ -3313,6 +3727,7 @@
             "Instructor": "Hari Narayanan V"
         },
         {
+            "sno": 415,
             "code": "LAN7020",
             "name": "Ethics and Professional Life",
             "LTP": "1-0-0",
@@ -3321,6 +3736,7 @@
             "Instructor": "George"
         },
         {
+            "sno": 416,
             "code": "LAN3020",
             "name": "Professional Ethics - II",
             "LTP": "1-0-0",
@@ -3329,6 +3745,7 @@
             "Instructor": "Prasenjeet"
         },
         {
+            "sno": 417,
             "code": "LAL7870",
             "name": "Histories, Philosophies, and Critical Approaches to the Liberal Arts",
             "LTP": "3-0-0",
@@ -3337,6 +3754,7 @@
             "Instructor": "Parichay, Anupama"
         },
         {
+            "sno": 418,
             "code": "LAL7560",
             "name": "World Literature & Global Cinema",
             "LTP": "3-0-0",
@@ -3345,6 +3763,7 @@
             "Instructor": "Parichay"
         },
         {
+            "sno": 419,
             "code": "LAL2030",
             "name": "Regional Literature in translation",
             "LTP": "3-0-0",
@@ -3353,6 +3772,7 @@
             "Instructor": "Sreeedevi D"
         },
         {
+            "sno": 420,
             "code": "ECL2XXX",
             "name": "Circuit Theory",
             "LTP": "3-0-0",
@@ -3361,6 +3781,7 @@
             "Instructor": "Dr. Nitin Bhatia"
         },
         {
+            "sno": 421,
             "code": "ECL2XXX",
             "name": "Engineering Electromagnetics",
             "LTP": "3-1-0",
@@ -3369,6 +3790,7 @@
             "Instructor": "Dr. Mahesh Kumar"
         },
         {
+            "sno": 422,
             "code": "ECL2XXX",
             "name": "Digital Design",
             "LTP": "3-0-0",
@@ -3377,6 +3799,7 @@
             "Instructor": "Dr. Jai Narayan Tripathi"
         },
         {
+            "sno": 423,
             "code": "ECL2XXX",
             "name": "Semiconductor Devices and Technology",
             "LTP": "3-0-0",
@@ -3385,6 +3808,7 @@
             "Instructor": "Dr. Shree Prakash Tiwari"
         },
         {
+            "sno": 424,
             "code": "ECP2XXX",
             "name": "ECE Lab I",
             "LTP": "0-0-6",
@@ -3393,6 +3817,7 @@
             "Instructor": ""
         },
         {
+            "sno": 425,
             "code": "ECL71590",
             "name": "Advanced Electromagnetics",
             "LTP": "3-0-0",
@@ -3401,6 +3826,7 @@
             "Instructor": "Dr. Abhishek Sharma"
         },
         {
+            "sno": 426,
             "code": "ECL71610",
             "name": "Microwave Circuits",
             "LTP": "3-0-0",
@@ -3409,6 +3835,7 @@
             "Instructor": "Dr. Arani Ali Khan"
         },
         {
+            "sno": 427,
             "code": "ECL71550",
             "name": "Fiber Optic Devices and Components",
             "LTP": "3-0-0",
@@ -3417,6 +3844,7 @@
             "Instructor": "Dr. Nitin Bhatia"
         },
         {
+            "sno": 428,
             "code": "ECP71610",
             "name": "Microwave Circuits Lab",
             "LTP": "0-0-2",
@@ -3425,6 +3853,7 @@
             "Instructor": "Dr. Abhishek Sharma"
         },
         {
+            "sno": 429,
             "code": "ECL7XXXX",
             "name": "Microwave and Optical Measurements",
             "LTP": "3-0-0",
@@ -3433,6 +3862,7 @@
             "Instructor": "Dr. Manoj Gupta Dr. Nitin Bhatia"
         },
         {
+            "sno": 430,
             "code": "ECP7XXXX",
             "name": "Microwave and Optical Measurements Lab",
             "LTP": "0-0-2",
@@ -3441,6 +3871,7 @@
             "Instructor": "Dr. Abhishek Sharma"
         },
         {
+            "sno": 431,
             "code": "ECL7XX0",
             "name": "Optical Communication Systems",
             "LTP": "3-0-0",
@@ -3449,6 +3880,7 @@
             "Instructor": "Dr. Arpit"
         },
         {
+            "sno": 432,
             "code": "ECL7XX0",
             "name": "Photonic Devices and Circuits",
             "LTP": "3-0-0",
@@ -3457,6 +3889,7 @@
             "Instructor": "Dr. Arpit"
         },
         {
+            "sno": 433,
             "code": "ECL7XXXX",
             "name": "RFIC and MMIC",
             "LTP": "3-0-0",
@@ -3465,6 +3898,7 @@
             "Instructor": "Dr. Arani Ali Khan"
         },
         {
+            "sno": 434,
             "code": "ECL71591",
             "name": "Antennas and Wave Propagation",
             "LTP": "3-0-0",
@@ -3473,6 +3907,7 @@
             "Instructor": "Dr. Abhishek Sharma"
         },
         {
+            "sno": 435,
             "code": "ECL7XX0",
             "name": "IR Detectors and Imaging",
             "LTP": "3-0-0",
@@ -3481,6 +3916,7 @@
             "Instructor": "Dr. Nitin Bhatia"
         },
         {
+            "sno": 436,
             "code": "ECL7990",
             "name": "RF System Design for Communications",
             "LTP": "3-0-0",
@@ -3489,6 +3925,7 @@
             "Instructor": "Dr. Manoj Gupta"
         },
         {
+            "sno": 437,
             "code": "ECL7010",
             "name": "Applied Linear Algebra",
             "LTP": "3-0-0",
@@ -3497,6 +3934,7 @@
             "Instructor": "EE Deptt."
         },
         {
+            "sno": 438,
             "code": "ECL7008",
             "name": "Digital Communications",
             "LTP": "3-0-0",
@@ -3505,6 +3943,7 @@
             "Instructor": "Dr. Aashish Mathur"
         },
         {
+            "sno": 439,
             "code": "ECL7020",
             "name": "Statistical Signal Analysis",
             "LTP": "3-0-0",
@@ -3513,6 +3952,7 @@
             "Instructor": "Dr. Suraj Srivastava"
         },
         {
+            "sno": 440,
             "code": "ECL7XXX",
             "name": "Wireless Communication",
             "LTP": "3-0-0",
@@ -3521,6 +3961,7 @@
             "Instructor": "Dr. Arun Kumar Singh"
         },
         {
+            "sno": 441,
             "code": "ECL7XXX",
             "name": "Machine Learning for Communications",
             "LTP": "3-0-0",
@@ -3529,6 +3970,7 @@
             "Instructor": "Dr. Suraj Srivastava"
         },
         {
+            "sno": 442,
             "code": "ECL7XXX",
             "name": "Coding Theory",
             "LTP": "3-0-0",
@@ -3537,6 +3979,7 @@
             "Instructor": "Dr. Aashish Mathur"
         },
         {
+            "sno": 443,
             "code": "EEL7030",
             "name": "Advanced Digital Signal Processing",
             "LTP": "3-0-0",
@@ -3545,6 +3988,7 @@
             "Instructor": "From EE Dept."
         },
         {
+            "sno": 444,
             "code": "ECL7XXX",
             "name": "Data Communication and Networking",
             "LTP": "3-0-0",
@@ -3553,6 +3997,7 @@
             "Instructor": "Dr. Pradyumna Kumar Bishoyi"
         },
         {
+            "sno": 445,
             "code": "CSL7590",
             "name": "Deep Learning",
             "LTP": "3-0-0",
@@ -3561,6 +4006,7 @@
             "Instructor": "From CSE Dept."
         },
         {
+            "sno": 446,
             "code": "ECL7XX0",
             "name": "IC Technology",
             "LTP": "3-0-0",
@@ -3569,6 +4015,7 @@
             "Instructor": "Dr. Akshay"
         },
         {
+            "sno": 447,
             "code": "ECP7XX0",
             "name": "IC Fabrication Lab",
             "LTP": "0-0-2",
@@ -3577,6 +4024,7 @@
             "Instructor": "Dr. Akshay"
         },
         {
+            "sno": 448,
             "code": "ECL71580",
             "name": "Solid State Devices",
             "LTP": "3-0-0",
@@ -3585,6 +4033,7 @@
             "Instructor": "Dr. Harshit Agarwal"
         },
         {
+            "sno": 449,
             "code": "ECL7980",
             "name": "Analog IC Design",
             "LTP": "3-0-2",
@@ -3593,6 +4042,7 @@
             "Instructor": "Dr. Amandeep"
         },
         {
+            "sno": 450,
             "code": "ECL7320",
             "name": "Digital VLSI Design",
             "LTP": "3-0-0",
@@ -3601,6 +4051,7 @@
             "Instructor": "Dr. Bhupendra"
         },
         {
+            "sno": 451,
             "code": "ECL7XX0",
             "name": "Hardware Design for Artificial Intelligence",
             "LTP": "3-0-0",
@@ -3609,6 +4060,7 @@
             "Instructor": "Dr. Binod"
         },
         {
+            "sno": 452,
             "code": "ECL7XX0",
             "name": "In-Memory Computing",
             "LTP": "3-0-0",
@@ -3617,6 +4069,7 @@
             "Instructor": "Dr. Bhupendra"
         },
         {
+            "sno": 453,
             "code": "ECL7XX0",
             "name": "Mixed Signal Circuit Design",
             "LTP": "3-0-0",
@@ -3625,6 +4078,7 @@
             "Instructor": "Dr. Amandeep"
         },
         {
+            "sno": 454,
             "code": "ECL7XX0",
             "name": "SoC Testing & Verification",
             "LTP": "3-0-0",
@@ -3633,6 +4087,7 @@
             "Instructor": "Dr. Binod"
         },
         {
+            "sno": 455,
             "code": "CHL3070",
             "name": "Mass transfer II",
             "LTP": "3-0-3",
@@ -3641,6 +4096,7 @@
             "Instructor": "Dr. Praveen/ Dr. Rachael"
         },
         {
+            "sno": 456,
             "code": "CHL4030",
             "name": "Process Plant Design & Economics",
             "LTP": "3-0-3",
@@ -3649,6 +4105,7 @@
             "Instructor": "Dr. Sumit Kamal"
         },
         {
+            "sno": 457,
             "code": "CHL4010",
             "name": "Transport Phenomena",
             "LTP": "3-1-0",
@@ -3657,6 +4114,7 @@
             "Instructor": "Dr. Rakshit"
         },
         {
+            "sno": 458,
             "code": "CHL4020",
             "name": "Process Control and AI Applications",
             "LTP": "3-0-2",
@@ -3665,6 +4123,7 @@
             "Instructor": "Dr. Santhosh"
         },
         {
+            "sno": 459,
             "code": "CHP3060",
             "name": "Fluid Mechanics-Lab",
             "LTP": "0-0-2",
@@ -3673,6 +4132,7 @@
             "Instructor": "Dr. Rakshit"
         },
         {
+            "sno": 460,
             "code": "CHL2070",
             "name": "Chemical Engineering Thermodynamics",
             "LTP": "3-0-0",
@@ -3681,6 +4141,7 @@
             "Instructor": "Dr. Prashant"
         },
         {
+            "sno": 461,
             "code": "CHL2080",
             "name": "Process Heat Transfer",
             "LTP": "3-0-0",
@@ -3689,6 +4150,7 @@
             "Instructor": "Dr. Tara"
         },
         {
+            "sno": 462,
             "code": "CHL2090",
             "name": "Chemical Reaction Engineering",
             "LTP": "3-1-0",
@@ -3697,6 +4159,7 @@
             "Instructor": "Dr. Manoj"
         },
         {
+            "sno": 463,
             "code": "CHL2100",
             "name": "Mass Transfer – I",
             "LTP": "3-1-0",
@@ -3705,6 +4168,7 @@
             "Instructor": "Dr. Angan"
         },
         {
+            "sno": 464,
             "code": "CHL2110",
             "name": "Fuel and Energy Technology",
             "LTP": "3-0-0",
@@ -3713,6 +4177,7 @@
             "Instructor": "Dr. Jigar"
         },
         {
+            "sno": 465,
             "code": "CHL2120",
             "name": "Chemical Engineering Lab I",
             "LTP": "0-0-6",
@@ -3721,6 +4186,7 @@
             "Instructor": "Dr. Rachael/Dr. Manokaran"
         },
         {
+            "sno": 466,
             "code": "CHL7090",
             "name": "Advanced Thermodynamics",
             "LTP": "3-0-0",
@@ -3729,6 +4195,7 @@
             "Instructor": "Dr. Krunal"
         },
         {
+            "sno": 467,
             "code": "CHL7020",
             "name": "Advanced Mathematical Methods in Chemical Engineering",
             "LTP": "3-0-0",
@@ -3737,6 +4204,7 @@
             "Instructor": "Dr. Tara"
         },
         {
+            "sno": 468,
             "code": "CHL7070",
             "name": "Advanced Reaction Engineering",
             "LTP": "3-0-0",
@@ -3745,6 +4213,7 @@
             "Instructor": "Dr. Manokaran"
         },
         {
+            "sno": 469,
             "code": "CHL 7030",
             "name": "Advanced Transport Phenomena",
             "LTP": "3-0-0",
@@ -3753,6 +4222,7 @@
             "Instructor": "Dr. Vikky"
         },
         {
+            "sno": 470,
             "code": "CHL4360",
             "name": "Biochemical Engineering (UG)",
             "LTP": "3-0-0",
@@ -3761,6 +4231,7 @@
             "Instructor": "Dr. Parag/Dr. Rachael"
         },
         {
+            "sno": 471,
             "code": "CHL7380",
             "name": "Modelling of Atoms, Molecules & Surfaces (UG/PG)",
             "LTP": "3-0-0",
@@ -3769,6 +4240,7 @@
             "Instructor": "Dr. Angan"
         },
         {
+            "sno": 472,
             "code": "CHL7360",
             "name": "Data Analytics in Process Modelling and Simulation (UG)",
             "LTP": "2-0-2",
@@ -3777,6 +4249,7 @@
             "Instructor": "Dr. Praveen"
         },
         {
+            "sno": 473,
             "code": "CHL7450",
             "name": "Principle of Electrochemical Engineering (PG)",
             "LTP": "3-0-0",
@@ -3785,6 +4258,7 @@
             "Instructor": "Dr. Prashant"
         },
         {
+            "sno": 474,
             "code": "CHL4420",
             "name": "Membrane Technology (UG)",
             "LTP": "3-0-0",
@@ -3793,6 +4267,7 @@
             "Instructor": "Dr. Vikky"
         },
         {
+            "sno": 475,
             "code": "CHL7800",
             "name": "Novel Separation Processes (PG)",
             "LTP": "3-0-0",
@@ -3801,6 +4276,7 @@
             "Instructor": "Dr. Krunal"
         },
         {
+            "sno": 476,
             "code": "CHL7480",
             "name": "Artificial Intelligence in Chemical Reactor Control (UG)",
             "LTP": "3-0-2",
@@ -3809,6 +4285,7 @@
             "Instructor": "Dr. Santhosh"
         },
         {
+            "sno": 477,
             "code": "CHL7530",
             "name": "Heterogeneous Catalysis and Catalytic Reactors (PG)",
             "LTP": "3-0-0",
@@ -3817,6 +4294,7 @@
             "Instructor": "Dr. Sumit Kamal"
         },
         {
+            "sno": 478,
             "code": "CHL4210",
             "name": "Solid waste management (UG)",
             "LTP": "3-0-0",
@@ -3825,6 +4303,7 @@
             "Instructor": "Dr. Manoj"
         },
         {
+            "sno": 479,
             "code": "CHL7230",
             "name": "Ocean Thermal Energy Conversion (OTEC) Process (UG)",
             "LTP": "1-0-0",
@@ -3833,6 +4312,7 @@
             "Instructor": "Dr. Sumit Parvate"
         },
         {
+            "sno": 480,
             "code": "CHL4350",
             "name": "Petrochemical Engineering (UG)",
             "LTP": "3-0-0",
@@ -3841,6 +4321,7 @@
             "Instructor": "Dr. Rachael"
         },
         {
+            "sno": 481,
             "code": "CHL7730",
             "name": "Advanced Wastewater Treatment (PG)",
             "LTP": "3-0-0",
@@ -3849,6 +4330,7 @@
             "Instructor": "Dr. Jigar"
         },
         {
+            "sno": 482,
             "code": "CHL4450",
             "name": "Interfacial Engineering in Soft Matter (UG)",
             "LTP": "3-0-0",
@@ -3857,6 +4339,7 @@
             "Instructor": "Dr. Prateek"
         },
         {
+            "sno": 483,
             "code": "CHL7490",
             "name": "Structure-property of polymers (UG/PG)",
             "LTP": "3-0-0",
@@ -3865,6 +4348,7 @@
             "Instructor": "Dr. Sumit Parvate"
         },
         {
+            "sno": 484,
             "code": "CHN1010",
             "name": "Design Credit",
             "LTP": "0-0-4",
@@ -3873,6 +4357,7 @@
             "Instructor": "Dr. Angan"
         },
         {
+            "sno": 485,
             "code": "CHN2010",
             "name": "Design Credit",
             "LTP": "0-0-4",
@@ -3881,6 +4366,7 @@
             "Instructor": "Dr. Vikky"
         },
         {
+            "sno": 486,
             "code": "CHN3010",
             "name": "Design Credit",
             "LTP": "0-0-4",
@@ -3889,6 +4375,7 @@
             "Instructor": "Dr. Santhosh"
         },
         {
+            "sno": 487,
             "code": "CHT8980",
             "name": "Thesis",
             "LTP": "0-0-6",
@@ -3897,6 +4384,7 @@
             "Instructor": "Dr. Sumit"
         },
         {
+            "sno": 488,
             "code": "CHT8990",
             "name": "Thesis",
             "LTP": "0-0-12",
@@ -3905,6 +4393,7 @@
             "Instructor": "Dr. Sumit"
         },
         {
+            "sno": 489,
             "code": "CHT8970",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -3913,6 +4402,7 @@
             "Instructor": "Dr. Sumit"
         },
         {
+            "sno": 490,
             "code": "CHT7020",
             "name": "Thesis (M.Tech)",
             "LTP": "0-0-16",
@@ -3921,6 +4411,7 @@
             "Instructor": "Dr. Tara"
         },
         {
+            "sno": 491,
             "code": "EEL2040",
             "name": "Engineering Electromagnetics",
             "LTP": "3-0-0",
@@ -3929,6 +4420,7 @@
             "Instructor": "Bharat Singh Rajpurohit"
         },
         {
+            "sno": 492,
             "code": "EEL2100",
             "name": "Digital Design",
             "LTP": "3-0-0",
@@ -3937,6 +4429,7 @@
             "Instructor": "Payal Vyankat Dahiwale"
         },
         {
+            "sno": 493,
             "code": "EEL2090",
             "name": "Engineering Optimization",
             "LTP": "3-0-0",
@@ -3945,6 +4438,7 @@
             "Instructor": "Rajendra Nagar"
         },
         {
+            "sno": 494,
             "code": "EEL3020",
             "name": "Electrical Machines",
             "LTP": "3-0-0",
@@ -3953,6 +4447,7 @@
             "Instructor": "Abdul Gafoor Shaik"
         },
         {
+            "sno": 495,
             "code": "EEL2080",
             "name": "Statistical Inference and Modeling",
             "LTP": "3-0-0",
@@ -3961,6 +4456,7 @@
             "Instructor": "Manish Narwaria"
         },
         {
+            "sno": 496,
             "code": "EEP2500",
             "name": "Electrical Engineering Lab I",
             "LTP": "0-0-6",
@@ -3969,6 +4465,7 @@
             "Instructor": "Rajendra Nagar, Kunwar, Bharat Singh Rajpurohit, Payal Vyankat Dahiwale"
         },
         {
+            "sno": 497,
             "code": "EEL3060",
             "name": "Power Engineering",
             "LTP": "3-0-3",
@@ -3977,6 +4474,7 @@
             "Instructor": "Bandi Ravi Kumar"
         },
         {
+            "sno": 498,
             "code": "EEL3070",
             "name": "Digital Signal Processing",
             "LTP": "3-0-0",
@@ -3985,6 +4483,7 @@
             "Instructor": "Amit Bhardwaj"
         },
         {
+            "sno": 499,
             "code": "EEP3030",
             "name": "Electrical Machines Lab",
             "LTP": "0-0-3",
@@ -3993,6 +4492,7 @@
             "Instructor": "Abdul Gafoor Shaik & Bharat Singh Rajpurohit"
         },
         {
+            "sno": 500,
             "code": "EEL3090",
             "name": "Embedded Systems",
             "LTP": "3-0-0",
@@ -4001,6 +4501,7 @@
             "Instructor": "Bhivraj Suthar & Niladri Sekhar Tripathy"
         },
         {
+            "sno": 501,
             "code": "EEL3080",
             "name": "Data Communication Networks",
             "LTP": "3-0-0",
@@ -4009,6 +4510,7 @@
             "Instructor": "Pradyumna Kumar"
         },
         {
+            "sno": 502,
             "code": "EEP3020",
             "name": "Digital Systems Lab",
             "LTP": "0-0-2",
@@ -4017,6 +4519,7 @@
             "Instructor": "Manoj Gupta"
         },
         {
+            "sno": 503,
             "code": "EEP3010",
             "name": "Communication Systems Lab",
             "LTP": "0-0-2",
@@ -4025,6 +4528,7 @@
             "Instructor": "Suraj Srivastava"
         },
         {
+            "sno": 504,
             "code": "EEL7140",
             "name": "Advanced Control System",
             "LTP": "3-0-0",
@@ -4033,6 +4537,7 @@
             "Instructor": "Saurav Kumar"
         },
         {
+            "sno": 505,
             "code": "EEL7300",
             "name": "Computational Methods in Power System Analysis",
             "LTP": "3-0-0",
@@ -4041,6 +4546,7 @@
             "Instructor": "Vineeth V"
         },
         {
+            "sno": 506,
             "code": "EEL7700",
             "name": "Electric Drive Systems",
             "LTP": "3-0-0",
@@ -4049,6 +4555,7 @@
             "Instructor": "Nishant Kumar"
         },
         {
+            "sno": 507,
             "code": "EEL71720",
             "name": "Power Electronic Converters",
             "LTP": "3-0-0",
@@ -4057,6 +4564,7 @@
             "Instructor": "Kunwar Aditya"
         },
         {
+            "sno": 508,
             "code": "EEP7140",
             "name": "Integrated Power and Drives Laboratory",
             "LTP": "0-0-2",
@@ -4065,6 +4573,7 @@
             "Instructor": "Ravi Yadav"
         },
         {
+            "sno": 509,
             "code": "EEL7080",
             "name": "Introduction to CyberPhysical Systems",
             "LTP": "3-0-0",
@@ -4073,6 +4582,7 @@
             "Instructor": "Niladri Sekhar Tripathy"
         },
         {
+            "sno": 510,
             "code": "EEL7150",
             "name": "Embedded System Design",
             "LTP": "3-0-0",
@@ -4081,6 +4591,7 @@
             "Instructor": "Deepak Fulwani"
         },
         {
+            "sno": 511,
             "code": "EEL7100",
             "name": "Data Communication and Networking",
             "LTP": "3-0-0",
@@ -4089,6 +4600,7 @@
             "Instructor": "Pradyumna Kumar"
         },
         {
+            "sno": 512,
             "code": "EEL7301",
             "name": "Optimization Methods for Power System",
             "LTP": "3-0-0",
@@ -4097,6 +4609,7 @@
             "Instructor": "Vineeth V"
         },
         {
+            "sno": 513,
             "code": "EEL7302",
             "name": "Control Techniques in Power Engineering",
             "LTP": "3-0-0",
@@ -4105,6 +4618,7 @@
             "Instructor": "Kunwar Aditya"
         },
         {
+            "sno": 514,
             "code": "EEL7303",
             "name": "Modern Power System Operation and Control",
             "LTP": "3-0-0",
@@ -4113,6 +4627,7 @@
             "Instructor": "Ravi Yadav"
         },
         {
+            "sno": 515,
             "code": "EEL7340",
             "name": "Power System Protection",
             "LTP": "3-0-0",
@@ -4121,6 +4636,7 @@
             "Instructor": "Bandi Ravi Kumar"
         },
         {
+            "sno": 516,
             "code": "EEL7220",
             "name": "Renewable Energy Systems",
             "LTP": "3-0-0",
@@ -4129,6 +4645,7 @@
             "Instructor": "Abdul Gafoor Shaik"
         },
         {
+            "sno": 517,
             "code": "EEL7030",
             "name": "Advanced Digital Signal Processing",
             "LTP": "3-0-0",
@@ -4137,6 +4654,7 @@
             "Instructor": "Sandeep Yadav"
         },
         {
+            "sno": 518,
             "code": "RML7220",
             "name": "Mobile Robots",
             "LTP": "3-0-0",
@@ -4145,6 +4663,7 @@
             "Instructor": "Riby Abraham Boby"
         },
         {
+            "sno": 519,
             "code": "MEL7080",
             "name": "Robotics",
             "LTP": "3-0-0",
@@ -4153,6 +4672,7 @@
             "Instructor": "Roshan Kumar Hota"
         },
         {
+            "sno": 520,
             "code": "RML7310",
             "name": "Networked Dynamical Systems and Control",
             "LTP": "3-0-0",
@@ -4161,6 +4681,7 @@
             "Instructor": "Anoop Jain"
         },
         {
+            "sno": 521,
             "code": "EEL7511",
             "name": "Optimization Techniques for Signal Representation and Processing",
             "LTP": "3-0-0",
@@ -4169,6 +4690,7 @@
             "Instructor": "Himanshu Kumar"
         },
         {
+            "sno": 522,
             "code": "EEL1010",
             "name": "Introduction to Electrical Engineering",
             "LTP": "3-0-2",
@@ -4177,6 +4699,7 @@
             "Instructor": "Deepak Fulwani"
         },
         {
+            "sno": 523,
             "code": "EEL7009",
             "name": "Applied Linear Algebra",
             "LTP": "3-0-0",
@@ -4185,6 +4708,7 @@
             "Instructor": "Sandeep Yadav"
         },
         {
+            "sno": 524,
             "code": "EET8970",
             "name": "PhD Thesis",
             "LTP": "",
@@ -4193,6 +4717,7 @@
             "Instructor": "Niladri"
         },
         {
+            "sno": 525,
             "code": "EET8990",
             "name": "PhD Thesis",
             "LTP": "",
@@ -4201,6 +4726,7 @@
             "Instructor": "Niladri"
         },
         {
+            "sno": 526,
             "code": "EET7960",
             "name": "M.Tech Thesis Part 2",
             "LTP": "",
@@ -4209,6 +4735,7 @@
             "Instructor": "Saurav Kumar"
         },
         {
+            "sno": 527,
             "code": "EEL7920",
             "name": "Automotive Electronics Design",
             "LTP": "3-0-0",
@@ -4217,6 +4744,7 @@
             "Instructor": "Bharat Singh Rajpurohit"
         },
         {
+            "sno": 528,
             "code": "EEL2010",
             "name": "Signals and Systems",
             "LTP": "3-1-0-",
@@ -4225,6 +4753,7 @@
             "Instructor": "Anil Kumar Tiwari"
         },
         {
+            "sno": 529,
             "code": "",
             "name": "Nonlinear and Adaptive Control",
             "LTP": "3-0-0",
@@ -4233,6 +4762,7 @@
             "Instructor": "Saurav Kumar"
         },
         {
+            "sno": 530,
             "code": "",
             "name": "Introduction to Machine Learning",
             "LTP": "3-0-2",
@@ -4241,6 +4771,7 @@
             "Instructor": "Navchetan Awasthi, Deeksha Varshney"
         },
         {
+            "sno": 531,
             "code": "CSLXXXX",
             "name": "Introduction to Profession",
             "LTP": "0-0-2",
@@ -4249,6 +4780,7 @@
             "Instructor": "Mayank Vatsa"
         },
         {
+            "sno": 532,
             "code": "EEL2020",
             "name": "Digital Design",
             "LTP": "3-0-2",
@@ -4257,6 +4789,7 @@
             "Instructor": "Offered by EE"
         },
         {
+            "sno": 533,
             "code": "CSL2060",
             "name": "Software Engineering",
             "LTP": "3-0-2",
@@ -4265,6 +4798,7 @@
             "Instructor": "Sumit Kalra"
         },
         {
+            "sno": 534,
             "code": "CSL2090",
             "name": "Principles of Computer Systems - II",
             "LTP": "3-0-2",
@@ -4273,6 +4807,7 @@
             "Instructor": "Suchetana Chakraborty"
         },
         {
+            "sno": 535,
             "code": "CSL3090",
             "name": "Artificial Intelligence",
             "LTP": "3-0-0",
@@ -4281,6 +4816,7 @@
             "Instructor": "Yashaswi Verma"
         },
         {
+            "sno": 536,
             "code": "CSL3130",
             "name": "Computer Organization and Architecture",
             "LTP": "3-0-2",
@@ -4289,6 +4825,7 @@
             "Instructor": "Mohit Jangid"
         },
         {
+            "sno": 537,
             "code": "CSL3050",
             "name": "Database Systems",
             "LTP": "3-0-2",
@@ -4297,6 +4834,7 @@
             "Instructor": "Susil Kumar Mohanty"
         },
         {
+            "sno": 538,
             "code": "CSLXXXX",
             "name": "Data Engineering",
             "LTP": "3-0-2",
@@ -4305,6 +4843,7 @@
             "Instructor": "Dip Sankar Banerjee"
         },
         {
+            "sno": 539,
             "code": "CSLXXXX",
             "name": "Data Visualization",
             "LTP": "3-0-2",
@@ -4313,6 +4852,7 @@
             "Instructor": "Hardik Jain"
         },
         {
+            "sno": 540,
             "code": "CSN3010",
             "name": "Ethics, Policy, Law and Regulations in AI",
             "LTP": "1-0-0",
@@ -4321,6 +4861,7 @@
             "Instructor": "Gaurav Harit"
         },
         {
+            "sno": 541,
             "code": "CSL3080",
             "name": "Computer Networks",
             "LTP": "3-0-3",
@@ -4329,6 +4870,7 @@
             "Instructor": "Debasis Das"
         },
         {
+            "sno": 542,
             "code": "CSL4050",
             "name": "Data Visualization",
             "LTP": "3-0-3",
@@ -4337,6 +4879,7 @@
             "Instructor": "Romi Banerjee"
         },
         {
+            "sno": 543,
             "code": "CSL4020",
             "name": "Deep Learning",
             "LTP": "3-0-3",
@@ -4345,6 +4888,7 @@
             "Instructor": "Pratik Mazumder"
         },
         {
+            "sno": 544,
             "code": "MAL4320",
             "name": "Statistical Inference and Simulation Techniques (DS+X)",
             "LTP": "3-0-0",
@@ -4353,6 +4897,7 @@
             "Instructor": "Sidharth Ranjan"
         },
         {
+            "sno": 545,
             "code": "CSL6010",
             "name": "Cyber Security",
             "LTP": "3-0-2",
@@ -4361,6 +4906,7 @@
             "Instructor": "Manish Narwaria"
         },
         {
+            "sno": 546,
             "code": "CSL7140",
             "name": "Complexity Theory (CS Core Bouquet-Algo)",
             "LTP": "3-0-0",
@@ -4369,6 +4915,7 @@
             "Instructor": "Vimal Raj Sharma"
         },
         {
+            "sno": 547,
             "code": "CSL7370",
             "name": "Dependable AI",
             "LTP": "3-0-0",
@@ -4377,6 +4924,7 @@
             "Instructor": "Deepak Mishra"
         },
         {
+            "sno": 548,
             "code": "CSLxxxx",
             "name": "Embedded Systems (CS Core Bouquet-HW)",
             "LTP": "3-0-0",
@@ -4385,6 +4933,7 @@
             "Instructor": "Offered by EE"
         },
         {
+            "sno": 549,
             "code": "CSL7190",
             "name": "Advanced Computer Architecture and Operating Systems",
             "LTP": "3-0-0",
@@ -4393,6 +4942,7 @@
             "Instructor": "Palash Das"
         },
         {
+            "sno": 550,
             "code": "CSL7590",
             "name": "Deep Learning",
             "LTP": "3-0-0",
@@ -4401,6 +4951,7 @@
             "Instructor": "Angshuman Paul"
         },
         {
+            "sno": 551,
             "code": "",
             "name": "Engineering Design II",
             "LTP": "0-0-2",
@@ -4409,6 +4960,7 @@
             "Instructor": "Vimal Raj Sharma, Mohit Jangid"
         },
         {
+            "sno": 552,
             "code": "CSL7360",
             "name": "Computer Vision",
             "LTP": "3-0-0",
@@ -4417,6 +4969,7 @@
             "Instructor": "Bikash Santra"
         },
         {
+            "sno": 553,
             "code": "CSL7450",
             "name": "Computer Graphics",
             "LTP": "3-0-0",
@@ -4425,6 +4978,7 @@
             "Instructor": "Anushka Joshi"
         },
         {
+            "sno": 554,
             "code": "CSL7210",
             "name": "ML-DL-Ops",
             "LTP": "2-0-2",
@@ -4433,6 +4987,7 @@
             "Instructor": "Mayank Vatsa"
         },
         {
+            "sno": 555,
             "code": "CSL7640",
             "name": "Natural Language Understanding",
             "LTP": "3-0-0",
@@ -4441,6 +4996,7 @@
             "Instructor": "Anand Mishra"
         },
         {
+            "sno": 556,
             "code": "CSL7770",
             "name": "Speech Understanding",
             "LTP": "3-0-0",
@@ -4449,6 +5005,7 @@
             "Instructor": "Richa Singh"
         },
         {
+            "sno": 557,
             "code": "CSL7490",
             "name": "Introduction to Blockchain",
             "LTP": "3-0-0",
@@ -4457,6 +5014,7 @@
             "Instructor": "Nitin Awathare"
         },
         {
+            "sno": 558,
             "code": "CSLxxxx",
             "name": "Systems for Machine Learning",
             "LTP": "3-0-0",
@@ -4465,6 +5023,7 @@
             "Instructor": "Sidharth Sharma"
         },
         {
+            "sno": 559,
             "code": "CSL7780",
             "name": "Approximation Algorithms",
             "LTP": "3-0-0",
@@ -4473,6 +5032,7 @@
             "Instructor": "Tanmay Inamdar"
         },
         {
+            "sno": 560,
             "code": "CSD4010",
             "name": "AI Specialization Project",
             "LTP": "0-0-6",
@@ -4481,6 +5041,7 @@
             "Instructor": "Pratik Mazumder"
         },
         {
+            "sno": 561,
             "code": "CSN1020",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -4489,6 +5050,7 @@
             "Instructor": "Palash Das"
         },
         {
+            "sno": 562,
             "code": "CSN2020",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -4497,6 +5059,7 @@
             "Instructor": "Romi Banerjee"
         },
         {
+            "sno": 563,
             "code": "CSN3020",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -4505,6 +5068,7 @@
             "Instructor": "Tanmay Inamdar"
         },
         {
+            "sno": 564,
             "code": "CSD7050",
             "name": "MTech Project Part-2",
             "LTP": "0-0-22",
@@ -4513,6 +5077,7 @@
             "Instructor": "Angshuman Paul"
         },
         {
+            "sno": 565,
             "code": "CST8020",
             "name": "MTech Thesis Part-2",
             "LTP": "0-0-16",
@@ -4521,6 +5086,7 @@
             "Instructor": "Angshuman Paul"
         },
         {
+            "sno": 566,
             "code": "CST8980",
             "name": "Thesis",
             "LTP": "0-0-6",
@@ -4529,6 +5095,7 @@
             "Instructor": "Vimal Raj Sharma"
         },
         {
+            "sno": 567,
             "code": "CST8990",
             "name": "Thesis",
             "LTP": "0-0-12",
@@ -4537,6 +5104,7 @@
             "Instructor": "Vimal Raj Sharma"
         },
         {
+            "sno": 568,
             "code": "CST8940",
             "name": "Thesis",
             "LTP": "0-0-4",
@@ -4545,6 +5113,7 @@
             "Instructor": "Vimal Raj Sharma"
         },
         {
+            "sno": 569,
             "code": "CST8960",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -4553,6 +5122,7 @@
             "Instructor": "Vimal Raj Sharma"
         },
         {
+            "sno": 570,
             "code": "CST8910",
             "name": "MS Thesis",
             "LTP": "0-0-12",
@@ -4561,6 +5131,7 @@
             "Instructor": "Vimal Raj Sharma"
         },
         {
+            "sno": 571,
             "code": "DSL7130",
             "name": "Character Design",
             "LTP": "1-0-4",
@@ -4569,6 +5140,7 @@
             "Instructor": "Sumana Som"
         },
         {
+            "sno": 572,
             "code": "DSL7140",
             "name": "Animation Principles and Techniques",
             "LTP": "1-0-4",
@@ -4577,6 +5149,7 @@
             "Instructor": "Tanaya"
         },
         {
+            "sno": 573,
             "code": "DSL7200",
             "name": "Usability Engineering",
             "LTP": "1-0-4",
@@ -4585,6 +5158,7 @@
             "Instructor": "Pranjal"
         },
         {
+            "sno": 574,
             "code": "DSL7220",
             "name": "Principles of Game Design",
             "LTP": "1-0-4",
@@ -4593,6 +5167,7 @@
             "Instructor": "Kedar D"
         },
         {
+            "sno": 575,
             "code": "DSL7230",
             "name": "Special Topics in XR (Instructional Design)",
             "LTP": "1-0-4",
@@ -4601,6 +5176,7 @@
             "Instructor": "Pankaj"
         },
         {
+            "sno": 576,
             "code": "DSL7550",
             "name": "Designing Data Visualizations",
             "LTP": "1-0-4",
@@ -4609,6 +5185,7 @@
             "Instructor": "Sajan Pillai"
         },
         {
+            "sno": 577,
             "code": "DSL7540",
             "name": "Product Visualisation and Ideation",
             "LTP": "1-0-4",
@@ -4617,6 +5194,7 @@
             "Instructor": "Gaurav"
         },
         {
+            "sno": 578,
             "code": "DSL7630",
             "name": "AI and ML for Smart Product Design",
             "LTP": "1-0-4",
@@ -4625,6 +5203,7 @@
             "Instructor": "Pranjal"
         },
         {
+            "sno": 579,
             "code": "DSL7550",
             "name": "Designing Data Visualisations",
             "LTP": "1-0-4",
@@ -4633,6 +5212,7 @@
             "Instructor": "Sajan Pillai"
         },
         {
+            "sno": 580,
             "code": "DSL7560",
             "name": "Computer-Aided Design",
             "LTP": "1-0-4",
@@ -4641,6 +5221,7 @@
             "Instructor": "Gaurav"
         },
         {
+            "sno": 581,
             "code": "DSL7570",
             "name": "Product Semantics",
             "LTP": "1-0-4",
@@ -4649,6 +5230,7 @@
             "Instructor": "Shiv"
         },
         {
+            "sno": 582,
             "code": "DSL7580",
             "name": "Nature-inspired Design",
             "LTP": "1-0-4",
@@ -4657,6 +5239,7 @@
             "Instructor": "Shiv"
         },
         {
+            "sno": 583,
             "code": "DSL7590",
             "name": "Product Ergonomics",
             "LTP": "2-0-2",
@@ -4665,6 +5248,7 @@
             "Instructor": "Priyabrata Rautray"
         },
         {
+            "sno": 584,
             "code": "DSL7610",
             "name": "Special Topics in Smart Product Design",
             "LTP": "2-0-2",
@@ -4673,6 +5257,7 @@
             "Instructor": "Abhishek"
         },
         {
+            "sno": 585,
             "code": "SEL7010",
             "name": "Sustainability Assessment Techniques",
             "LTP": "3-0-0",
@@ -4681,6 +5266,7 @@
             "Instructor": "Dr. Chandana N."
         },
         {
+            "sno": 586,
             "code": "SEL7020",
             "name": "Resource Resilience",
             "LTP": "3-0-0",
@@ -4689,6 +5275,7 @@
             "Instructor": "Dr. Kirti Sankhala"
         },
         {
+            "sno": 587,
             "code": "SEL7030",
             "name": "Systems Approach to Sustainable Development",
             "LTP": "3-0-0",
@@ -4697,6 +5284,7 @@
             "Instructor": "Dr. Abhinav Gupta"
         },
         {
+            "sno": 588,
             "code": "SEL7040",
             "name": "Environmental Technologies",
             "LTP": "3-0-0",
@@ -4705,6 +5293,7 @@
             "Instructor": "Dr. Chandana N."
         },
         {
+            "sno": 589,
             "code": "SEL7050",
             "name": "Water Sustainability",
             "LTP": "3-0-0",
@@ -4713,6 +5302,7 @@
             "Instructor": "Dr. Akshat Verma"
         },
         {
+            "sno": 590,
             "code": "SEL7110",
             "name": "Biodiversity and Natural Resources",
             "LTP": "3-0-0",
@@ -4721,6 +5311,7 @@
             "Instructor": "Dr. Navinya Chimurkar"
         },
         {
+            "sno": 591,
             "code": "SEL7120",
             "name": "Climate change Risk, Adaptation and Mitigation",
             "LTP": "3-0-0",
@@ -4729,6 +5320,7 @@
             "Instructor": "Dr. Rajyalakshmi Garaga"
         },
         {
+            "sno": 592,
             "code": "SEL7070",
             "name": "Principles of Membrane Fabrication",
             "LTP": "3-0-0",
@@ -4737,6 +5329,7 @@
             "Instructor": "Dr. Kirti Sankhala"
         },
         {
+            "sno": 593,
             "code": "SEP7500",
             "name": "Environmental and Sustainability Engineering Laboratory",
             "LTP": "0-0-4",
@@ -4745,6 +5338,7 @@
             "Instructor": "Dr. Chandana N."
         },
         {
+            "sno": 594,
             "code": "SES7600",
             "name": "Summer Thesis",
             "LTP": "0-0-8",
@@ -4753,6 +5347,7 @@
             "Instructor": "Dr. Chandana N."
         },
         {
+            "sno": 595,
             "code": "SET7610",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -4761,6 +5356,7 @@
             "Instructor": "Dr. Chandana N."
         },
         {
+            "sno": 596,
             "code": "SET7620",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -4769,6 +5365,7 @@
             "Instructor": "Dr. Chandana N."
         },
         {
+            "sno": 597,
             "code": "SET8010",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -4777,6 +5374,7 @@
             "Instructor": "Dr. Kirti Sankhala"
         },
         {
+            "sno": 598,
             "code": "PHL1040",
             "name": "General Physics-II",
             "LTP": "3-0-2",
@@ -4785,6 +5383,7 @@
             "Instructor": "Debasmita Dwibedi"
         },
         {
+            "sno": 599,
             "code": "PHL2220",
             "name": "Electromagnetic Theory",
             "LTP": "3-1-0",
@@ -4793,6 +5392,7 @@
             "Instructor": "Sagar Kumar Verma"
         },
         {
+            "sno": 600,
             "code": "PHL2230",
             "name": "Foundations of Quantum and Modern Physics",
             "LTP": "3-1-0",
@@ -4801,6 +5401,7 @@
             "Instructor": "Prabhat Jaiswal"
         },
         {
+            "sno": 601,
             "code": "MAL2140",
             "name": "Differential Equations",
             "LTP": "",
@@ -4809,6 +5410,7 @@
             "Instructor": "From Mathematics Department"
         },
         {
+            "sno": 602,
             "code": "PHD2010",
             "name": "Project",
             "LTP": "0-0-3",
@@ -4817,6 +5419,7 @@
             "Instructor": "Naveen Kumar Tailor"
         },
         {
+            "sno": 603,
             "code": "PHL2230",
             "name": "Foundations of Quantum and Modern Physics",
             "LTP": "3-1--0",
@@ -4825,6 +5428,7 @@
             "Instructor": "Prabhat Jaiswal"
         },
         {
+            "sno": 604,
             "code": "PHL3130",
             "name": "Foundations of Nuclear and Particle Physics",
             "LTP": "3-0-0",
@@ -4833,6 +5437,7 @@
             "Instructor": "Jitendra HEP"
         },
         {
+            "sno": 605,
             "code": "PHL3140",
             "name": "Introduction to Materials Characterization",
             "LTP": "3-0-0",
@@ -4841,6 +5446,7 @@
             "Instructor": "Shahab Ahmad"
         },
         {
+            "sno": 606,
             "code": "PHL 3XXX",
             "name": "Numerical Computations",
             "LTP": "3-0-0",
@@ -4849,6 +5455,7 @@
             "Instructor": "From Mathematics Department"
         },
         {
+            "sno": 607,
             "code": "PHL3150",
             "name": "Electronics II",
             "LTP": "3-0-0",
@@ -4857,6 +5464,7 @@
             "Instructor": "Satyajit Sahu"
         },
         {
+            "sno": 608,
             "code": "PHD3010",
             "name": "Physics Project",
             "LTP": "0-0-3",
@@ -4865,6 +5473,7 @@
             "Instructor": "Sagar K Verma"
         },
         {
+            "sno": 609,
             "code": "PHL1010",
             "name": "Electromagnetism & Optics (Theory)",
             "LTP": "3-0-0",
@@ -4873,6 +5482,7 @@
             "Instructor": "Sunita* + Durgamadhab"
         },
         {
+            "sno": 610,
             "code": "PHP1010",
             "name": "Electromagnetism & Optics (Lab)",
             "LTP": "0-0-2",
@@ -4881,6 +5491,7 @@
             "Instructor": "Sunita + Durgamadhab*"
         },
         {
+            "sno": 611,
             "code": "OSN1040",
             "name": "Social Connect and Responsibilities II (2 Faculty)",
             "LTP": "0-0-1",
@@ -4889,6 +5500,7 @@
             "Instructor": "Debasmita* + Srivatsa"
         },
         {
+            "sno": 612,
             "code": "OAE1020",
             "name": "Engineering Design II (2 Faculty)",
             "LTP": "0-0-2",
@@ -4897,6 +5509,7 @@
             "Instructor": "Dushyant* + Jitendra CMP"
         },
         {
+            "sno": 613,
             "code": "PHL2060",
             "name": "Modern Physics",
             "LTP": "3-0-0",
@@ -4905,6 +5518,7 @@
             "Instructor": "Srivatsa"
         },
         {
+            "sno": 614,
             "code": "PHl2170",
             "name": "Semiconducting and Optoelectronic Devices",
             "LTP": "3-0-0",
@@ -4913,6 +5527,7 @@
             "Instructor": "Satyajit Sahu"
         },
         {
+            "sno": 615,
             "code": "PHL2160",
             "name": "Crystallography",
             "LTP": "3-0-0",
@@ -4921,6 +5536,7 @@
             "Instructor": "Krishna"
         },
         {
+            "sno": 616,
             "code": "PHL2180",
             "name": "Scientific Computing and Machine Learning",
             "LTP": "3-0-0",
@@ -4929,6 +5545,7 @@
             "Instructor": "Santosh"
         },
         {
+            "sno": 617,
             "code": "PHL2190",
             "name": "Quantum Information",
             "LTP": "3-0-0",
@@ -4937,6 +5554,7 @@
             "Instructor": "Amit"
         },
         {
+            "sno": 618,
             "code": "PHP2030",
             "name": "General Engineering Physics Lab",
             "LTP": "0-0-6",
@@ -4945,6 +5563,7 @@
             "Instructor": "Ambesh* +Ram Prakash + Prabhat"
         },
         {
+            "sno": 619,
             "code": "PHN1020",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -4953,6 +5572,7 @@
             "Instructor": "Jitendra HEP"
         },
         {
+            "sno": 620,
             "code": "PHL3040",
             "name": "Medical Physics",
             "LTP": "2-0-0",
@@ -4961,6 +5581,7 @@
             "Instructor": "Ramprakash"
         },
         {
+            "sno": 621,
             "code": "PHL3050",
             "name": "Nuclear Radiation and Energy",
             "LTP": "2-0-0",
@@ -4969,6 +5590,7 @@
             "Instructor": "Durgamadhab"
         },
         {
+            "sno": 622,
             "code": "PHL3060",
             "name": "Interaction of Radiation with matter",
             "LTP": "2-0-2",
@@ -4977,6 +5599,7 @@
             "Instructor": "Lata"
         },
         {
+            "sno": 623,
             "code": "PHL3070",
             "name": "Semiconducting and Optoelectronic Devices",
             "LTP": "3-0-2",
@@ -4985,6 +5608,7 @@
             "Instructor": "Satyajit Sahu"
         },
         {
+            "sno": 624,
             "code": "PHL3080",
             "name": "Entrepreneurship for Physicists",
             "LTP": "2-0-0",
@@ -4993,6 +5617,7 @@
             "Instructor": "Ramprakash"
         },
         {
+            "sno": 625,
             "code": "PHP3040",
             "name": "Applied Optics Lab",
             "LTP": "0-0-3",
@@ -5001,6 +5626,7 @@
             "Instructor": "Shahab"
         },
         {
+            "sno": 626,
             "code": "PHP3050",
             "name": "Modern physics Lab",
             "LTP": "0-0-2",
@@ -5009,6 +5635,7 @@
             "Instructor": "Narayanan"
         },
         {
+            "sno": 627,
             "code": "PHP3060",
             "name": "Radiation and Particle Detection Lab",
             "LTP": "0-0-2",
@@ -5017,6 +5644,7 @@
             "Instructor": "Lata + Jitendra HEP"
         },
         {
+            "sno": 628,
             "code": "PHD4010",
             "name": "BS Project",
             "LTP": "0-0-6",
@@ -5025,6 +5653,7 @@
             "Instructor": "Amit"
         },
         {
+            "sno": 629,
             "code": "PHN2020",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -5033,6 +5662,7 @@
             "Instructor": "Amit"
         },
         {
+            "sno": 630,
             "code": "QCL4020",
             "name": "Quantum Computing",
             "LTP": "3-1-0",
@@ -5041,6 +5671,7 @@
             "Instructor": "Srivatsa"
         },
         {
+            "sno": 631,
             "code": "",
             "name": "SC (SME) - Course 1",
             "LTP": "3-0-0",
@@ -5049,6 +5680,7 @@
             "Instructor": "Instructor from SME Department"
         },
         {
+            "sno": 632,
             "code": "PHL4050",
             "name": "EM and Neutrino Astronomy",
             "LTP": "3-0-0",
@@ -5057,6 +5689,7 @@
             "Instructor": "Reetanjali"
         },
         {
+            "sno": 633,
             "code": "PHD6300",
             "name": "Specilization Core Project (SC)",
             "LTP": "0-0-6",
@@ -5065,6 +5698,7 @@
             "Instructor": "Ramprakash"
         },
         {
+            "sno": 634,
             "code": "PHN3020",
             "name": "Design/Practical Experience",
             "LTP": "0-0-4",
@@ -5073,6 +5707,7 @@
             "Instructor": "Ramprakash"
         },
         {
+            "sno": 635,
             "code": "PHD7700",
             "name": "Specilization Elective Project (SE)",
             "LTP": "0-0-14",
@@ -5081,6 +5716,7 @@
             "Instructor": "Ramprakash"
         },
         {
+            "sno": 636,
             "code": "PHL4160",
             "name": "Electrodynamics",
             "LTP": "3-0-0",
@@ -5089,6 +5725,7 @@
             "Instructor": "Sunita* + Krishna"
         },
         {
+            "sno": 637,
             "code": "PHL4170",
             "name": "Condensed Matter Physics",
             "LTP": "3-0-0",
@@ -5097,6 +5734,7 @@
             "Instructor": "Dushyant"
         },
         {
+            "sno": 638,
             "code": "PHL4180",
             "name": "Atomic and Molecular Spectroscopy",
             "LTP": "3-0-0",
@@ -5105,6 +5743,7 @@
             "Instructor": "Naveen Tailor"
         },
         {
+            "sno": 639,
             "code": "PHL4190",
             "name": "Nuclear and Particle Physics",
             "LTP": "3-0-0",
@@ -5113,6 +5752,7 @@
             "Instructor": "Jitendra HEP"
         },
         {
+            "sno": 640,
             "code": "PHL4200",
             "name": "Advanced Quantum Mechanics",
             "LTP": "3-0-0",
@@ -5121,6 +5761,7 @@
             "Instructor": "Monika Sinha"
         },
         {
+            "sno": 641,
             "code": "PHL4210",
             "name": "Scientific Computing and Machine Learning",
             "LTP": "3-0-0",
@@ -5129,6 +5770,7 @@
             "Instructor": "Santosh*"
         },
         {
+            "sno": 642,
             "code": "PHP4020",
             "name": "Physics Lab 2",
             "LTP": "0-0-6",
@@ -5137,6 +5779,7 @@
             "Instructor": "Dushyant + Ambesh + Santosh"
         },
         {
+            "sno": 643,
             "code": "PHD6050",
             "name": "MSc. Project II",
             "LTP": "0-0-20",
@@ -5145,6 +5788,7 @@
             "Instructor": "Shahab"
         },
         {
+            "sno": 644,
             "code": "PHL7560",
             "name": "Advanced Statistical Physics",
             "LTP": "3-0-0",
@@ -5153,6 +5797,7 @@
             "Instructor": "Prabhat"
         },
         {
+            "sno": 645,
             "code": "PHL7550",
             "name": "Advanced Condensed Matter Physics",
             "LTP": "3-0-0",
@@ -5161,6 +5806,7 @@
             "Instructor": "Ambesh"
         },
         {
+            "sno": 646,
             "code": "PHL7370",
             "name": "Cold Plasma Technologies",
             "LTP": "3-0-0",
@@ -5169,6 +5815,7 @@
             "Instructor": "Ramprakash"
         },
         {
+            "sno": 647,
             "code": "PHL7490",
             "name": "High Energy Physics",
             "LTP": "3-0-0",
@@ -5177,6 +5824,7 @@
             "Instructor": "Lata"
         },
         {
+            "sno": 648,
             "code": "PHL7510",
             "name": "Energy Harvesting",
             "LTP": "3-0-0",
@@ -5185,6 +5833,7 @@
             "Instructor": "Naveen + Shahab*"
         },
         {
+            "sno": 649,
             "code": "PHL7480",
             "name": "Open Quantum Systems",
             "LTP": "3-0-0",
@@ -5193,6 +5842,7 @@
             "Instructor": "Subhashish"
         },
         {
+            "sno": 650,
             "code": "PHL7460",
             "name": "General Theory of Relativity",
             "LTP": "3-0-0",
@@ -5201,6 +5851,7 @@
             "Instructor": "Monika Sinha"
         },
         {
+            "sno": 651,
             "code": "PHL7330",
             "name": "Laser Technology and Ultrafast optics",
             "LTP": "3-0-0",
@@ -5209,6 +5860,7 @@
             "Instructor": "Sagar"
         },
         {
+            "sno": 652,
             "code": "QCL7330",
             "name": "Device Indepedent Quantum Technologies",
             "LTP": "3-0-0",
@@ -5217,6 +5869,7 @@
             "Instructor": "Amit"
         },
         {
+            "sno": 653,
             "code": "QCL7380",
             "name": "Continous variable quantum information",
             "LTP": "3-0-0",
@@ -5225,6 +5878,7 @@
             "Instructor": "Subhashish"
         },
         {
+            "sno": 654,
             "code": "QCL7010",
             "name": "Seminal Features of Quantum information processing",
             "LTP": "3-0-0",
@@ -5233,6 +5887,7 @@
             "Instructor": "Atul Kumar"
         },
         {
+            "sno": 655,
             "code": "QCL7070",
             "name": "Quantum Computation (Newtech)",
             "LTP": "3-0-0",
@@ -5241,6 +5896,7 @@
             "Instructor": "Srivatsa"
         },
         {
+            "sno": 656,
             "code": "QCL7080",
             "name": "Introduction to Quantum Information (Newtech)",
             "LTP": "2-0-2",
@@ -5249,6 +5905,7 @@
             "Instructor": "V Narayanan"
         },
         {
+            "sno": 657,
             "code": "QCL7350",
             "name": "Quantum-Inspired Optimization (Newtech)",
             "LTP": "2-0-2",
@@ -5257,6 +5914,7 @@
             "Instructor": "Kirankumar"
         },
         {
+            "sno": 658,
             "code": "QCL7320",
             "name": "Quantum cryptography and coding (Newtech)",
             "LTP": "3-0-0",
@@ -5265,6 +5923,7 @@
             "Instructor": "V Narayanan"
         },
         {
+            "sno": 659,
             "code": "PHT8980",
             "name": "Thesis",
             "LTP": "0-0-6",
@@ -5273,6 +5932,7 @@
             "Instructor": ""
         },
         {
+            "sno": 660,
             "code": "PHT8990",
             "name": "Thesis",
             "LTP": "0-0-12",
@@ -5281,6 +5941,7 @@
             "Instructor": ""
         },
         {
+            "sno": 661,
             "code": "PH799",
             "name": "PhD Thesis",
             "LTP": "0-0-0",
@@ -5289,6 +5950,7 @@
             "Instructor": ""
         },
         {
+            "sno": 662,
             "code": "PHT8970",
             "name": "Thesis",
             "LTP": "0-0-16",
@@ -5297,6 +5959,7 @@
             "Instructor": "Monika Sinha"
         },
         {
+            "sno": 663,
             "code": "QCT8970",
             "name": "Thesis",
             "LTP": "0-0-16",

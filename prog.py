@@ -28,7 +28,8 @@ for sheet_name, df in all_sheets.items():
 
     # Convert rows to dict
     for _, row in df.iterrows():
-        courses.append(row.to_dict())
+        # Serial number used in shareable URLs (?c=1,2,3)
+        courses.append({"sno": len(courses) + 1, **row.to_dict()})
 
 final_json = {
     "courses": courses
